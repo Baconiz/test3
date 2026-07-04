@@ -1,0 +1,7082 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Happy Birthday Kurtlyn!!</title>
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+function toggleTheme(){
+
+    playClick();
+
+    const body =
+    document.body;
+
+    const btn =
+    document.getElementById(
+    "themeToggle");
+
+    body.classList.toggle(
+    "dark-mode");
+
+    const isDark =
+    body.classList.contains(
+    "dark-mode");
+
+    btn.innerHTML =
+    isDark
+    ? '<span id="themeIcon">🌙</span>'
+    : '<span id="themeIcon">☀️</span>';
+
+    localStorage.setItem(
+    "theme",
+    isDark ? "dark" : "light"
+    );
+
+}
+
+window.addEventListener("load",()=>{
+
+    if(
+        localStorage.getItem("theme")
+        === "dark"
+    ){
+
+        document.body.classList.add(
+        "dark-mode");
+
+        document.getElementById(
+        "themeToggle"
+        ).innerHTML =
+        '<span id="themeIcon">☀️</span>';
+
+    }
+   
+   
+    });
+
+</script>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+body{
+
+    margin:0;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    min-height:100vh;
+
+    background:#ffdbe8;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* BACKGROUND */
+
+
+.simple-bg{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+
+.blur1{
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.28);
+
+    top:-150px;
+
+    left:-120px;
+
+    filter:blur(60px);
+
+}
+
+
+.blur2{
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    bottom:-120px;
+
+    right:-80px;
+
+    filter:blur(55px);
+
+}
+
+
+.blur3{
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.12);
+
+    top:40%;
+
+    left:60%;
+
+    filter:blur(45px);
+
+}
+
+
+/* PAGE */
+
+
+.page{
+    overflow-y:auto;
+
+    display:none;
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.45s ease;
+
+    animation:fadeSmooth .5s ease;
+
+}
+
+
+.page.active{
+z-index:10;
+pointer-events:auto;
+
+    display:flex;
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+@keyframes fadeSmooth{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(18px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+/* TYPOGRAPHY */
+
+
+.main-title{
+
+    color:#880e4f;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    text-shadow:0 3px 12px rgba(0,0,0,.08);
+
+    line-height:1.1;
+
+}
+
+
+.sub-title{
+
+    color:#6a1b9a;
+
+    font-family:'Quicksand',sans-serif;
+
+    font-size:1.35rem;
+
+    font-weight:600;
+
+    line-height:1.7;
+
+}
+
+
+.section-title{
+
+    color:#880e4f;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+}
+
+
+.message-title{
+
+    color:#880e4f;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4.2rem;
+
+}
+
+
+.message-text{
+
+    color:#4a148c;
+
+    font-family:'Quicksand',sans-serif;
+
+    line-height:2;
+
+    font-size:1.05rem;
+
+    font-weight:500;
+
+}
+
+
+/* CARD */
+
+
+.soft-card{
+
+    background:rgba(255,255,255,.24);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+
+    0 10px 35px rgba(0,0,0,.08),
+
+    inset 0 1px 0 rgba(255,255,255,.35);
+
+}
+
+.arcadeCard{
+
+    position:relative;
+
+    padding:18px;
+
+    border:14px solid #ff8fbc;
+
+    border-radius:32px;
+
+    background-color:#ffdce9;
+
+    box-shadow:
+    0 0 0 4px #ffd2e5,
+    inset 0 0 0 4px #ffd2e5,
+    0 10px 25px rgba(255,143,188,.25);
+
+}
+
+
+/* BUTTONS */
+
+
+button{
+
+    transition:.25s ease;
+
+    cursor:pointer;
+
+    border:none;
+
+    font-family:'Quicksand',sans-serif;
+
+    font-weight:700;
+
+    border-radius:999px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+}
+
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+
+/* NAV BUTTONS */
+
+
+.bottom-nav{
+    position:fixed;
+    bottom:max(12px, env(safe-area-inset-bottom));
+    left:50%;
+    transform:translateX(-50%);
+    z-index:999;
+    display:flex;
+    gap:10px;
+    padding:8px 12px;
+    border-radius:999px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+}
+.page{
+    padding-bottom:110px !important;
+}
+
+/* GIFT */
+
+
+.gift-wrapper{
+
+    position:relative;
+
+    width:260px;
+
+    height:260px;
+
+}
+
+
+.gift-image{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+/* MESSAGE */
+
+
+.message-box{
+
+    max-height:72vh;
+
+    overflow-y:auto;
+
+}
+
+
+.hidden{
+
+    display:none;
+
+}
+
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff4f87;
+
+    border-radius:20px;
+
+}
+
+
+.typing-cursor::after{
+
+    content:"|";
+
+    animation:blink .7s infinite;
+
+}
+
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+.music-glow{
+animation:musicFloat 3s ease-in-out infinite;
+}
+@keyframes musicFloat{
+0%,100%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+}
+
+
+body.dark-mode{
+background:#181827;
+color:#f3f3f3;
+}
+body.dark-mode .soft-card{background:rgba(40,40,60,.6);border-color:rgba(255,255,255,.1);}
+body.dark-mode .main-title,body.dark-mode .section-title,body.dark-mode .message-title{color:#ffd6ea;}
+body.dark-mode .sub-title,body.dark-mode .message-text{color:#eee;}
+
+/* Loading screen dark mode */
+#giftLoading{
+    background:#ffdbe8;
+}
+
+body.dark-mode #giftLoading{
+    background:#181827;
+}
+
+body.dark-mode #giftLoading .section-title{
+    color:#ffd6ea;
+}
+
+body.dark-mode #loadingPercent{
+    color:#f3f3f3;
+}
+.dark-toggle{
+position:fixed;
+top:18px;
+right:18px;
+z-index:100000;
+width:52px;
+height:52px;
+border-radius:50%;
+border:none;
+background:rgba(255,255,255,.22);
+backdrop-filter:blur(18px);
+-webkit-backdrop-filter:blur(18px);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:24px;
+color:#880e4f;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+transition:
+opacity .9s ease,
+transform .8s cubic-bezier(.22,1,.36,1);
+will-change: transform, opacity;
+backface-visibility:hidden;
+
+}
+
+#settingsToggle{
+    transition:
+    transform .6s cubic-bezier(.34,1.56,.64,1);
+}
+
+
+.hidden-settings{
+    transform:translateX(90px) rotate(120deg);
+    pointer-events:none;
+}
+
+.faded-out{
+    opacity:0;
+}
+
+.dark-toggle:not(.hidden-settings){
+opacity:1;
+transform:translateX(0) rotate(0deg);
+}
+
+#langToggle{
+right:80px;
+}
+
+.dark-toggle:hover{
+filter:brightness(1.1);
+}
+
+body.dark-mode .dark-toggle{
+background:rgba(45,45,70,.75);
+color:#fff;
+}
+
+#themeIcon{
+display:inline-block;
+}
+
+.theme-spin{
+animation:themeSpin .5s ease;
+}
+
+@keyframes themeSpin{
+0%{
+transform:rotate(0deg) scale(1);
+}
+50%{
+transform:rotate(180deg) scale(1.25);
+}
+100%{
+transform:rotate(360deg) scale(1);
+}
+}
+
+
+.dark-toggle{transition:transform .35s ease,background .35s ease;}
+.dark-toggle.animate{animation:spinPop .6s ease;}
+@keyframes spinPop{
+0%{transform:scale(1) rotate(0deg);}
+40%{transform:scale(1.2) rotate(180deg);}
+100%{transform:scale(1) rotate(360deg);}
+}
+
+@keyframes shakeLock{
+0%,100%{transform:translateX(0);}
+20%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+60%{transform:translateX(-8px);}
+80%{transform:translateX(8px);}
+}
+
+@keyframes shakeLock{
+0%,100%{transform:translateX(0);}
+20%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+60%{transform:translateX(-8px);}
+80%{transform:translateX(8px);}
+}
+
+.shake-lock{
+animation:shakeLock .4s ease;
+}
+
+.lock-error{
+animation:lockError .4s ease;
+}
+
+@keyframes lockError{
+0%,100%{
+transform:translateX(0);
+background:#ff2e74;
+}
+20%{
+transform:translateX(-8px);
+}
+40%{
+transform:translateX(8px);
+}
+60%{
+transform:translateX(-8px);
+}
+80%{
+transform:translateX(8px);
+}
+50%{
+background:#ff1744;
+}
+}
+
+@media (max-width:768px){
+
+.dark-toggle{
+
+top:max(18px,env(safe-area-inset-top));
+
+right:max(18px,env(safe-area-inset-right));
+
+}
+
+}
+
+@media (max-width:600px){
+
+    #navToggleBtn{
+        display:flex;
+        top:80px;
+        right:18px;
+    }
+
+    .bottom-nav{
+        display:none;
+    }
+
+    .bottom-nav.show-nav{
+        display:flex !important;
+    }
+
+}
+
+@media (min-width:601px){
+
+    #navToggleBtn{
+        display:none !important;
+    }
+
+}
+
+/* Progress indicator */
+
+.progress-container{
+    width:100%;
+    max-width:320px;
+    margin:10px auto 20px;
+}
+
+.progress-bar{
+    height:10px;
+    border-radius:999px;
+    background:rgba(255,255,255,.25);
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    width:0%;
+    transition:.5s;
+    background:linear-gradient(90deg,#ff7eb3,#ff2e74);
+}
+
+.progress-text{
+    text-align:center;
+    font-size:.8rem;
+    font-weight:bold;
+    margin-bottom:8px;
+    opacity:.8;
+}
+.gift-notification{
+
+    position:fixed;
+
+    top:30px;
+
+    left:50%;
+
+    transform:translateX(-50%) translateY(-120px);
+
+    opacity:0;
+
+    z-index:999999;
+
+    min-width:300px;
+
+    max-width:90%;
+
+    padding:18px 25px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.22);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.15);
+
+    text-align:center;
+
+    transition:.45s ease;
+}
+
+.gift-notification.show{
+
+    opacity:1;
+
+    transform:translateX(-50%) translateY(0);
+}
+
+.gift-notification-title{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:1.4rem;
+
+    font-weight:700;
+
+    color:#880e4f;
+
+    margin-bottom:4px;
+}
+
+.gift-notification-text{
+
+    font-family:'Quicksand',sans-serif;
+
+    font-size:1.05rem;
+
+    font-weight:600;
+
+    color:#6a1b9a;
+}
+
+body.dark-mode .gift-notification{
+
+    background:rgba(40,40,60,.85);
+}
+
+body.dark-mode .gift-notification-title,
+body.dark-mode .gift-notification-text{
+
+    color:white;
+}
+
+.scoreBar{
+    width:100%;
+    height:10px;
+
+    margin:8px 0 12px;
+
+    background:rgba(255,255,255,.25);
+
+    border-radius:999px;
+
+    overflow:hidden;
+}
+
+#scoreFill{
+    width:0%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ff4f9a,
+        #ff9ec8
+    );
+
+    border-radius:999px;
+    
+    box-shadow:
+0 0 8px rgba(255,79,154,.5);
+
+}
+
+#level1Lives{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:6px;
+
+}
+
+#level1Lives span{
+
+    width:32px;
+
+    height:32px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    rgba(255,255,255,.25);
+
+    border-radius:10px;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,.08);
+
+}
+
+#levelIndicator{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff4f9a,
+        #ff9ec8
+    );
+
+    color:white !important;
+
+    font-weight:bold;
+
+    box-shadow:
+    0 6px 18px rgba(255,79,154,.3);
+
+}
+
+#gameArea{
+
+    position:relative;
+
+    width:100%;
+
+    height:420px;
+
+    overflow:hidden;
+
+    background:
+
+radial-gradient(
+    circle at 20px 320px,
+    #ffb6d9 0 3px,
+    transparent 4px
+),
+
+radial-gradient(
+    circle at 80px 360px,
+    #fff 0 3px,
+    transparent 4px
+),
+
+radial-gradient(
+    circle at 140px 330px,
+    #ffd966 0 3px,
+    transparent 4px
+),
+
+linear-gradient(
+    to bottom,
+    #87ceeb 0%,
+    #87ceeb 65%,
+    #7ed957 65%,
+    #6fcf4f 100%
+);
+
+    border-radius:22px;
+
+    border:4px solid #ffd2e5;
+
+    box-sizing:border-box;
+
+}
+
+.cloud{
+
+    position:absolute;
+
+    width:80px;
+    height:24px;
+
+    background:white;
+
+    opacity:.8;
+
+    border-radius:4px;
+
+    z-index:1;
+
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:20px;
+    height:20px;
+
+    background:white;
+
+    left:12px;
+    top:-10px;
+
+}
+
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:20px;
+    height:20px;
+
+    background:white;
+
+    right:12px;
+    top:-10px;
+
+}
+
+.cloud1{
+
+    top:30px;
+
+    animation:
+    cloudMove 35s linear infinite;
+
+}
+
+.cloud2{
+
+    top:80px;
+
+    animation:
+    cloudMove 50s linear infinite;
+
+    animation-delay:-15s;
+
+}
+
+.cloud3{
+
+    top:140px;
+
+    animation:
+    cloudMove 65s linear infinite;
+
+    animation-delay:-35s;
+
+}
+
+@keyframes cloudMove{
+
+    from{
+
+        transform:
+        translateX(-120px);
+
+    }
+
+    to{
+
+    transform:
+    translateX(700px);
+
+}
+
+}
+
+.gardenFlowers{
+
+    position:absolute;
+
+    right:-10px;
+
+    bottom:-5px;
+
+    font-size:30px;
+
+    z-index:0;
+    
+    opacity:.9;
+
+    pointer-events:none;
+
+    user-select:none;
+
+    animation:
+    flowerSway 3s ease-in-out infinite;
+
+}
+
+@keyframes flowerSway{
+
+    0%{
+        transform:rotate(-2deg);
+    }
+
+    50%{
+        transform:rotate(2deg);
+    }
+
+    100%{
+        transform:rotate(-2deg);
+    }
+
+}
+
+.sakuraTree{
+
+    position:absolute;
+
+    right:-50px;
+
+    bottom:0;
+
+    width:240px;
+
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:0;
+
+    opacity:.95;
+
+}
+
+.treeTrunk{
+
+    position:absolute;
+
+    right:85px;
+
+    bottom:0;
+
+    width:32px;
+
+    height:260px;
+
+    background:linear-gradient(
+        to right,
+        #5c3822,
+        #8a5a36,
+        #5c3822
+    );
+
+    border-radius:12px;
+
+    z-index:1;
+
+}
+
+.branch1{
+
+    position:absolute;
+
+    width:110px;
+
+    height:16px;
+
+    right:85px;
+
+    top:145px;
+
+    background:#6a4028;
+
+    border-radius:20px;
+
+    transform:rotate(-28deg);
+
+    z-index:2;
+
+}
+
+.branch2{
+
+    position:absolute;
+
+    width:90px;
+
+    height:14px;
+
+    right:95px;
+
+    top:100px;
+
+    background:#6a4028;
+
+    border-radius:20px;
+
+    transform:rotate(22deg);
+
+    z-index:2;
+
+}
+
+.treeLeaves{
+
+    position:absolute;
+
+    right:0;
+
+    top:10px;
+
+    width:170px;
+
+    height:170px;
+
+    background:#ffc4e1;
+
+    border-radius:50%;
+
+    z-index:3;
+
+}
+
+.treeLeaves::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    left:-70px;
+
+    top:35px;
+
+    background:#ffb6d9;
+
+    border-radius:50%;
+
+}
+
+.treeLeaves::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:130px;
+
+    height:130px;
+
+    right:-45px;
+
+    top:45px;
+
+    background:#ffd1e8;
+
+    border-radius:50%;
+
+}
+
+.sakuraTree::before{
+
+    content:"🌸";
+
+    position:absolute;
+
+    top:50px;
+
+    right:140px;
+
+    font-size:22px;
+
+    z-index:4;
+
+}
+
+.sakuraTree::after{
+
+    content:"🌸";
+
+    position:absolute;
+
+    top:100px;
+
+    right:40px;
+
+    font-size:20px;
+
+    z-index:4;
+
+}
+
+#gameHUD{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 14px;
+
+    margin-bottom:12px;
+
+    background:
+    rgba(255,255,255,.20);
+
+    border-radius:14px;
+
+    backdrop-filter:blur(8px);
+
+}
+
+
+#gameController button{
+
+outline:none;
+
+    user-select:none;
+
+    -webkit-user-select:none;
+
+    -webkit-touch-callout:none;
+
+    -webkit-tap-highlight-color:
+    transparent;
+
+    touch-action:
+    manipulation;
+
+min-width:55px;
+
+    width:55px;
+
+height:55px;
+
+    border:none;
+
+    border-radius:32px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ff8fbc,
+        #ff5f9d
+    );
+
+    box-shadow:
+    0 6px 16px rgba(255,95,157,.35),
+    inset 0 2px 0 rgba(255,255,255,.45);
+
+    transition:.15s;
+
+}
+
+#gameController button:active{
+
+    transform:
+    translateY(3px);
+
+    box-shadow:
+    0 2px 6px rgba(255,95,157,.25);
+
+}
+
+#dpad{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.dpadMiddle{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+#gameController{
+
+position:relative;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+    padding:24px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ffe7f1,
+        #ffd6e8
+    );
+
+    border:8px solid #ffb3d1;
+
+    border-radius:40px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08),
+    inset 0 2px 0 rgba(255,255,255,.5);
+
+}
+
+#dpad{
+    margin-right:40px;
+}
+
+#gameController::before,
+#gameController::after{
+
+    content:"";
+
+    width:30px;
+
+    height:120px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ffd6e8,
+        #ffc2dc
+    );
+
+    border-radius:999px;
+
+}
+
+#dpad{
+
+    flex:1;
+
+}
+
+#actionButtons{
+
+position:relative;
+
+left:20px;
+
+    flex:1;
+
+    justify-content:center;
+
+}
+
+#actionButtons{
+
+    display:flex;
+
+    gap:14px;
+
+    position:relative;
+
+    left:40px;
+
+}
+
+.actionBtn{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ff8fbc,
+        #ff5f9d
+    );
+
+    box-shadow:
+    0 6px 16px rgba(255,95,157,.35),
+    inset 0 2px 0 rgba(255,255,255,.45);
+
+    pointer-events:none;
+
+}
+
+#systemButtons{
+
+    position:absolute;
+
+    top:8px;
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+
+    display:flex;
+
+    gap:8px;
+
+    z-index:10;
+
+}
+
+#systemButtons button{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#880e4f;
+
+    background:
+    rgba(255,255,255,.7);
+
+    box-shadow:
+    0 4px 10px rgba(0,0,0,.08);
+
+}
+
+#pauseOverlay{
+
+    display:none;
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:9999;
+
+    background:
+    rgba(0,0,0,.35);
+
+    backdrop-filter:
+    blur(4px);
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    color:white;
+
+}
+
+#abButtons button{
+
+    font-size:36px;
+
+    line-height:1;
+
+}
+
+#controllerRow{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:relative;
+
+    left:-20px;
+
+}
+
+#systemButtons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-bottom:18px;
+
+}
+
+#pauseBtn,
+#resumeBtn{
+
+    width:50px;
+
+    height:24px;
+
+    min-width:50px;
+
+    border-radius:999px;
+
+    font-size:12px;
+    
+    font-weight:600;
+
+}
+
+#levelCompleteOverlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,.45);
+
+    backdrop-filter:
+    blur(6px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.completeBox{
+
+    text-align:center;
+
+    padding:28px;
+
+    border-radius:24px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #fff7fb,
+        #ffe5f0
+    );
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.15);
+
+}
+
+.completeTitle{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#ff4f9a;
+
+    margin-bottom:12px;
+
+}
+
+.completeSub{
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+    color:#880e4f;
+
+}
+
+.continueBtn{
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:16px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ff8fbc,
+        #ff5f9d
+    );
+
+}
+
+@keyframes startGamePulse{
+
+    0%{
+
+        transform:
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        scale(1.03);
+
+    }
+
+    100%{
+
+        transform:
+        scale(1);
+
+    }
+
+}
+
+.mobileGameMode{
+
+    position:fixed !important;
+
+    inset:0 !important;
+
+    width:100vw !important;
+
+    height:100vh !important;
+
+    margin:0 !important;
+
+    padding:0 !important;
+
+    z-index:999999;
+
+    background:#ffe6f0;
+
+}
+
+@media (max-width:768px){
+
+#level1Container{
+
+    min-height:auto;
+height:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.arcadeFrame{
+
+    flex:1;
+
+    height:auto !important;
+
+}
+
+#gameArea{
+
+    height:100% !important;
+
+}
+
+}
+
+
+
+/* MOBILE FLOWER GAME ENHANCEMENTS */
+@media (max-width:768px){
+
+#page-game{
+    padding:8px !important;
+}
+
+.arcadeCard{
+    padding:10px !important;
+    border-width:8px !important;
+}
+
+#gameArea{
+    height:45vh !important;
+    min-height:260px;
+}
+
+#gameController{
+    margin-top:10px;
+    padding:14px;
+    border-radius:26px;
+    flex-direction:column;
+}
+
+#gameController::before,
+#gameController::after{
+    display:none;
+}
+
+#controllerRow{
+    width:100%;
+    left:0 !important;
+    justify-content:space-between;
+    gap:12px;
+}
+
+#dpad{
+    margin-right:0 !important;
+    flex:none;
+}
+
+#actionButtons{
+    left:0 !important;
+    gap:8px;
+    flex:none;
+}
+
+#gameController button,
+.actionBtn{
+    width:64px !important;
+    height:64px !important;
+    min-width:64px !important;
+}
+
+#abButtons button,
+.actionBtn{
+    font-size:28px !important;
+}
+
+#systemButtons{
+    position:static !important;
+    transform:none !important;
+    margin-bottom:12px;
+}
+
+#levelIndicator,
+#level1Lives,
+#level1Score{
+    font-size:12px !important;
+}
+
+#gameHUD{
+    gap:6px;
+    padding:8px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.mobileGameMode{
+    padding:6px !important;
+}
+}
+
+/* Nintendo Switch Landscape Mode */
+@media (max-width:768px) and (orientation:landscape){
+
+#level1Container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    height:100vh;
+    padding:10px;
+}
+
+.arcadeFrame{
+    flex:1;
+    height:95vh;
+    max-width:none;
+}
+
+#gameArea{
+    height:95vh !important;
+    border-radius:28px;
+    border:10px solid #222;
+    box-shadow:
+    0 0 0 6px #444,
+    0 0 30px rgba(0,0,0,.4);
+}
+
+/* Left Joy-Con */
+#gameController{
+    position:static;
+    width:auto;
+    height:95vh;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:16px;
+    border-radius:36px;
+    background:#ececec;
+}
+
+#controllerRow{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+#dpad{
+    margin:0;
+    flex:none;
+}
+
+/* Right Joy-Con */
+#actionButtons{
+    left:0 !important;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.actionBtn{
+    width:70px;
+    height:70px;
+    font-size:28px;
+}
+
+/* Bigger controls */
+#gameController button{
+    width:70px;
+    height:70px;
+    min-width:70px;
+    font-size:28px;
+}
+
+/* Hide decorative bars */
+#gameController::before,
+#gameController::after{
+    display:none;
+}
+
+/* Move pause buttons to top */
+#systemButtons{
+    top:12px;
+}
+}
+
+
+@media (max-width:768px) and (orientation:portrait){
+
+/* PHONE ONLY - D-pad */
+#dpad button{
+    width:50px !important;
+    height:50px !important;
+    min-width:56px !important;
+    min-height:56px !important;
+    font-size:20px !important;
+}
+
+/* PHONE ONLY - A/B buttons */
+#actionButtons button{
+    width:50px !important;
+    height:50px !important;
+    min-width:56px !important;
+    min-height:56px !important;
+    font-size:20px !important;
+}
+
+    #gameArea{
+        height:320px !important;
+    }
+
+    #gameController{
+        padding:14px;
+        margin-top:12px;
+    }
+
+    #gameController button{
+    width:46px;
+    height:46px;
+    min-width:46px;
+    font-size:18px;
+}
+
+.actionBtn{
+    width:46px;
+    height:46px;
+}
+
+    #controllerRow{
+        left:0 !important;
+    }
+
+    #dpad{
+        margin-right:10px !important;
+    }
+
+    #actionButtons{
+        left:0 !important;
+        gap:10px;
+    }
+}
+@media (max-width:768px){
+
+    #gameTitle,
+    #gameSubtitle{
+        display:none !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #page-game{
+        justify-content:flex-start !important;
+        padding-top:20px !important;
+    }
+
+    .arcadeFrame{
+        margin-top:0 !important;
+    }
+
+}
+
+@media (max-width:768px) and (pointer:coarse){
+
+    #page-game{
+        padding-left:0 !important;
+        padding-right:0 !important;
+    }
+
+    .arcadeFrame{
+        width:100% !important;
+        margin:0 !important;
+    }
+
+    #gameArea{
+        width:100% !important;
+        box-sizing:border-box;
+    }
+
+}
+
+
+@media (max-width:768px) and (orientation:portrait){
+
+    /* D-pad buttons */
+    #dpad button{
+        width:40px !important;
+        height:40px !important;
+        min-width:40px !important;
+        min-height:40px !important;
+        font-size:16px !important;
+    }
+
+    /* A/B buttons */
+    #actionButtons button{
+        width:40px !important;
+        height:40px !important;
+        min-width:40px !important;
+        min-height:40px !important;
+        font-size:16px !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #page-game{
+        width:100% !important;
+        padding-left:0 !important;
+        padding-right:0 !important;
+        align-items:center !important;
+    }
+
+    .arcadeFrame{
+        width:100% !important;
+        max-width:100% !important;
+        margin:0 auto !important;
+        box-sizing:border-box !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #page-game{
+        padding:0 !important;
+        width:100vw !important;
+    }
+
+    .arcadeCard{
+        width:100% !important;
+        max-width:100% !important;
+        margin:0 !important;
+        border-radius:0 !important;
+    }
+
+    #level1Container{
+        width:100% !important;
+    }
+
+    .arcadeFrame{
+        width:100% !important;
+        margin:0 auto !important;
+    }
+
+    #gameArea{
+        width:100% !important;
+        box-sizing:border-box !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #gameController .pauseBtn,
+    #gameController .playBtn{
+
+        width:70px !important;
+        height:70px !important;
+        font-size:16px !important;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    #gameController button{
+
+        width:40px !important;
+        height:40px !important;
+        min-width:40px !important;
+        font-size:16px !important;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    #controllerRow{
+
+        justify-content:center !important;
+        gap:18px !important;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    #level1Lives{
+        font-size:18px !important;
+    }
+
+    #level1Score{
+        font-size:15px !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #gameButtons{
+        display:flex !important;
+        justify-content:center;
+        gap:10px;
+    }
+
+}
+
+@media (max-width:768px){
+
+    /* Compact HUD */
+    #level1Container{
+        font-size:.75em;
+    }
+
+    #level1Lives{
+        transform:scale(.65);
+        transform-origin:center;
+        margin:0 !important;
+    }
+
+    #level1Score{
+        font-size:12px !important;
+        margin:0 !important;
+    }
+
+    .scoreBar,
+    #scoreBar{
+        height:4px !important;
+        margin:2px 0 !important;
+    }
+
+    #scoreFill{
+        box-shadow:none !important;
+    }
+
+    /* Put everything closer together */
+    #level1Lives,
+    #level1Score,
+    .scoreBar{
+        margin-bottom:2px !important;
+    }
+}
+
+@media (max-width:768px){
+
+    #gameArea{
+        height:280px !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #basket{
+        font-size:34px !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #gameController button{
+        width:40px !important;
+        height:40px !important;
+        min-width:40px !important;
+        font-size:16px !important;
+    }
+
+}
+
+@media (max-width:768px){
+
+    #page-game{
+        display:flex;
+        flex-direction:column;
+    }
+
+    #page-game .bottom-nav{
+        position:static !important;
+        transform:none !important;
+
+        margin-top:auto !important;
+        margin-bottom:15px !important;
+
+        order:999;
+    }
+
+    #page-game .arcadeCard{
+        margin-bottom:20px;
+    }
+
+}
+
+.paused-animation *{
+    animation-play-state: paused !important;
+}
+
+
+
+
+@media (max-width:768px){
+    #page-game .bottom-nav{
+        position:static !important;
+        transform:none !important;
+        left:auto !important;
+        bottom:auto !important;
+        margin:12px auto 0 auto !important;
+        order:2;
+        z-index:1;
+    }
+
+    #page-game .arcadeCard{
+        display:flex;
+        flex-direction:column;
+    }
+
+    #page-game #gameArea{
+        margin-bottom:12px;
+    }
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<!-- BACKGROUND -->
+
+
+<div class="simple-bg">
+
+<div class="blur1"></div>
+
+<div class="blur2"></div>
+
+<div class="blur3"></div>
+
+</div>
+
+
+<!-- AUDIO -->
+
+
+<audio id="clickSound" preload="auto">
+
+<source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3">
+
+</audio>
+
+
+<audio id="openSound" preload="auto">
+<source src="https://assets.mixkit.co/active_storage/sfx/1998/1998-preview.mp3">
+</audio>
+
+
+<audio id="popSound" preload="auto">
+
+<source src="https://assets.mixkit.co/active_storage/sfx/270/270-preview.mp3">
+
+</audio>
+
+
+<audio id="typingSound" preload="auto">
+<source src="https://assets.mixkit.co/active_storage/sfx/2533/2533-preview.mp3">
+</audio>
+
+<audio id="errorSound" preload="auto">
+<source src="https://assets.mixkit.co/active_storage/sfx/2955/2955-preview.mp3">
+</audio>
+
+<audio id="notifySound" preload="auto">
+<source src="https://assets.mixkit.co/active_storage/sfx/951/951-preview.mp3">
+</audio>
+
+<!-- LOADING -->
+
+
+<div id="giftLoading"
+class="hidden fixed inset-0 z-[99999] flex-col items-center justify-center">
+
+<h1
+id="loadingTitle"
+class="section-title text-center mb-8">
+
+OPENING YOUR GIFT... HEHE
+
+</h1>
+
+
+<div class="w-[320px] h-5 bg-white/50 rounded-full overflow-hidden shadow-lg">
+
+
+<div
+
+id="loadingBar"
+
+class="h-full rounded-full"
+
+style="
+
+width:0%;
+
+background:linear-gradient(
+
+90deg,
+
+#ff2e74,
+
+#ff9a9e
+
+);
+
+transition:width .25s linear;
+
+">
+
+</div>
+
+
+</div>
+
+
+<p
+
+id="loadingPercent"
+
+class="sub-title mt-5">
+
+
+0%
+
+
+</p>
+
+
+</div>
+
+
+<!-- HOME PAGE -->
+
+
+<div id="page-home"
+
+class="page active flex-col items-center justify-center min-h-screen text-center px-6">
+
+
+<h1
+id="birthdayTitle"
+class="main-title">
+
+HAPPY BIRTHDAY!
+
+</h1>
+
+
+<p
+id="birthdaySubtitle"
+class="sub-title mb-8">
+
+Enjoy your special day ✨
+
+<br>
+
+07/21/26
+
+<br>
+
+To: Kurtlyn
+
+<br>
+
+From: Jj
+
+</p>
+
+
+<div class="gift-wrapper">
+
+
+<img
+
+id="giftClosed"
+
+class="gift-image"
+
+src="https://www.candigifts.co.uk/user/products/large/cat-triangle.jpg">
+
+
+</div>
+
+
+<div class="flex gap-6 mt-8">
+
+
+<button
+id="openGiftBtn"
+
+onclick="handleOpenGift()"
+
+class="px-10 py-3 text-white text-lg"
+
+style="background:#ff2e74;">
+
+🎁 Open
+
+</button>
+
+
+<button
+id="exitBtn"
+
+onclick="showPage('page-exit')"
+
+class="px-10 py-3 text-white text-lg"
+
+style="background:#7b1fa2;">
+
+🚪 Exit
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+<!-- OPENED PAGE -->
+
+
+<div id="page-opened"
+
+class="page flex-col items-center justify-center min-h-screen text-center px-6">
+
+
+<div class="bottom-nav">
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="backBtn px-5 py-2 text-sm"
+
+style="
+
+background:rgba(255,255,255,.35);
+
+color:#880e4f;
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.4);
+
+">
+
+
+⬅ Back
+
+
+</button>
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="px-5 py-2 text-sm text-white"
+
+style="background:#ff2e74;">
+
+
+🏠 Home
+
+
+</button>
+
+
+</div>
+
+
+<h1 id="giftPageTitle" class="section-title">
+HAPPY BIRTHDAY KURTLYN! 🎉
+</h1>
+
+<p id="giftPageSubtitle" class="sub-title mt-2">
+These are for you 💝
+</p>
+
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8 w-full max-w-4xl justify-items-center items-start">
+
+
+<!-- MESSAGE -->
+
+
+<div class="soft-card p-5 rounded-3xl flex flex-col items-center w-56">
+
+
+<img
+
+id="messageEnvelope"
+
+onclick="openMessage()"
+
+class="w-32 h-32 object-cover rounded-2xl cursor-pointer transition duration-300 hover:scale-105"
+
+src="https://images.pexels.com/photos/5713654/pexels-photo-5713654.jpeg?auto=compress&cs=tinysrgb&w=400">
+
+<p id="gift1Label" class="text-xs font-bold tracking-wider uppercase opacity-70">
+Gift #1
+</p>
+
+<button
+id="messageBtn"
+onclick="openMessage()"
+class="mt-4 px-6 py-2 text-white"
+style="background:#ff2e74;">
+
+💌 Message
+
+</button>
+
+
+</div>
+
+
+<!-- FLOWERS -->
+
+<div id="flowerCard" class="soft-card gift-locked p-5 rounded-3xl flex flex-col items-center w-56">
+
+
+<img
+id="flowerImage"
+onclick="openFlowerPage()"
+class="w-32 h-32 object-cover rounded-2xl cursor-pointer transition duration-300 hover:scale-105 opacity-50"
+
+src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1000&auto=format&fit=crop">
+
+<p id="gift2Label" class="text-xs font-bold tracking-wider uppercase opacity-70">
+Gift #2
+</p>
+
+<button
+id="flowerBtn"
+onclick="openFlowerPage()"
+class="mt-4 px-6 py-2 text-white"
+style="background:#7b1fa2;">
+
+🔒 Flowers
+
+</button>
+
+
+
+
+</div>
+
+
+<!-- MUSIC BOX -->
+<div class="soft-card p-5 rounded-3xl flex flex-col items-center w-56">
+<img
+id="musicImage"
+onclick="openMusicPage()"
+class="w-32 h-32 object-cover rounded-2xl cursor-pointer transition duration-300 hover:scale-105 opacity-50"
+src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop">
+
+<p id="gift3Label" class="text-xs font-bold tracking-wider uppercase opacity-70">
+Gift #3
+</p>
+
+<button
+id="musicBtn"
+onclick="openMusicPage()"
+class="mt-4 px-6 py-2 text-white"
+style="background:#ff2e74;">
+
+🔒 Music Box
+
+
+</button>
+</div>
+</div>
+
+
+</div>
+
+
+<!-- MESSAGE PAGE -->
+
+<h2 class="section-title">
+</h2>
+
+
+
+<div id="page-message"
+
+class="page flex-col items-center justify-center min-h-screen px-6 py-10">
+
+
+<div class="bottom-nav">
+
+
+<button
+
+onclick="showPage('page-opened')"
+
+class="backBtn px-5 py-2 text-sm"
+
+style="
+
+background:rgba(255,255,255,.35);
+
+color:#880e4f;
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.4);
+
+">
+
+
+⬅ Back
+
+
+</button>
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="px-5 py-2 text-sm text-white"
+
+style="background:#ff2e74;">
+
+
+🏠 Home
+
+
+</button>
+
+
+</div>
+
+
+<div
+
+class="soft-card message-box max-w-3xl w-full p-6 rounded-3xl">
+
+
+<h2 id="messageTitle"  class="message-title text-center mb-2">
+
+💌 A Message For You
+
+</h2>
+
+<p id="messageSubtitle" class="text-center text-[#6a1b9a] font-medium text-sm mb-6 italic">
+▶️ Play the video to proceed^^ and you can read my message below!
+</p>
+
+<div id="player" class="mb-5"></div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<p
+
+id="typingText"
+
+class="message-text whitespace-pre-line typing-cursor">
+
+</p>
+
+<button
+id="skipMessageBtn"
+onclick="skipMessage()"
+style="
+display:none;
+background:#ffffff;
+color:#ff2e74;
+padding:12px 20px;
+border:2px solid #ff2e74;
+border-radius:16px;
+font-weight:bold;
+font-size:15px;
+margin-top:20px;
+margin-right:10px;
+cursor:pointer;
+"
+>
+⏭ Skip Message
+</button>
+
+<button
+id="doneReadingBtn"
+onclick="finishReading()"
+style="
+display:none;
+background:#ff2e74;
+color:white;
+padding:14px 24px;
+border:none;
+border-radius:16px;
+font-weight:bold;
+font-size:16px;
+margin-top:20px;
+box-shadow:0 8px 20px rgba(255,46,116,.35);
+cursor:pointer;
+"
+>
+Done Reading
+</button>
+
+</div>
+
+
+</div>
+
+
+<!-- FLOWER PAGE -->
+
+
+
+<div id="page-flower"
+
+class="page flex-col items-center justify-center min-h-screen text-center px-6">
+
+
+<div class="bottom-nav">
+
+
+<button
+
+onclick="showPage('page-opened')"
+
+class="backBtn px-5 py-2 text-sm"
+
+style="
+
+background:rgba(255,255,255,.35);
+
+color:#880e4f;
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.4);
+
+">
+
+
+⬅ Back
+
+
+</button>
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="px-5 py-2 text-sm text-white"
+
+style="background:#ff2e74;">
+
+
+🏠 Home
+
+
+</button>
+
+
+</div>
+
+
+<h2
+id="flowerTitle"
+style="
+font-family:'Pacifico',cursive;
+font-size:2rem;
+">
+🌸 YOUR FAVORITE FLOWERSSS! 🌸
+</h2>
+
+
+
+<img
+
+class="w-80 rounded-3xl shadow-2xl"
+
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXeJDx5qCH5xWDfBxOgHSAtQvyuRM61FraAGBypNlVmcV1vZU9GRx499M&s=10">
+
+
+<p
+id="flowerSubtitle"
+style="
+font-family:'Poppins',sans-serif;
+font-size:1.1rem;
+text-align:center;
+opacity:.9;
+">
+These flowers are as beautiful as you 💕
+</p>
+
+<p
+style="
+font-family:'Poppins',sans-serif;
+font-style:italic;
+text-align:center;
+opacity:.8;
+margin-top:10px;
+">
+— I hope you like them po heheheh 🌸
+</p>
+
+<button
+id="flowerGameBtn"
+onclick="openFlowerGame()"
+class="mt-6 px-8 py-3 text-white text-lg"
+style="
+background:
+linear-gradient(
+    180deg,
+    #ff9ec8,
+    #ff5f9d
+);
+
+border:none;
+
+border-radius:24px;
+
+box-shadow:
+0 10px 24px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+
+font-weight:bold;
+
+padding:22px;
+
+transition:.15s;
+animation:
+startGamePulse 2s infinite;
+user-select:none;
+-webkit-user-select:none;
+-webkit-touch-callout:none;
+-webkit-tap-highlight-color:transparent;
+">
+<span style="
+font-size:24px;
+font-weight:800;
+letter-spacing:1px;
+">
+<span style="
+font-size:24px;
+font-weight:800;
+letter-spacing:2px;
+">
+START GAME
+</span>
+
+<br>
+
+<span style="
+font-size:13px;
+opacity:.8;
+font-weight:500;
+">
+Unlock Your Next Gift
+</span>
+</button>
+
+</div>
+
+
+<!-- GAME PAGE -->
+
+<div id="page-game"
+class="page flex-col items-center justify-center min-h-screen text-center px-6">
+
+<div class="bottom-nav">
+
+<button
+onclick="
+playClick();
+stopLevel1();
+disableMobileGameMode();
+document.getElementById('themeToggle').style.display='';
+showPage('page-flower');
+"
+class="backBtn px-5 py-2 text-sm"
+style="
+background:rgba(255,255,255,.35);
+color:#880e4f;
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.4);
+">
+
+⬅ Back
+
+</button>
+
+<button
+onclick="
+playClick();
+stopLevel1();
+disableMobileGameMode();
+document.getElementById('themeToggle').style.display='';
+showPage('page-flower');
+"
+class="px-5 py-2 text-sm text-white"
+style="background:#ff2e74;">
+
+🏠 Home
+
+</button>
+
+</div>
+
+
+<h2
+id="gameTitle"
+class="section-title mb-4">
+
+🎮 Birthday Challenge
+
+</h2>
+
+<p
+id="gameSubtitle"
+class="sub-title mb-8">
+
+Complete the challenge to unlock your next gift! 🎁
+
+</p>
+
+<div
+class="soft-card arcadeCard p-8 rounded-3xl max-w-xl w-full">
+
+<div
+id="gameContent"
+class="w-full">
+
+<div id="level1Container">
+
+<div
+id="level1Lives"
+style="
+font-size:24px;
+margin-bottom:10px;
+">
+
+<span id="life1">❤️</span>
+<span id="life2">❤️</span>
+<span id="life3">❤️</span>
+
+</div>
+
+<div
+id="level1Score"
+style="
+font-weight:bold;
+font-size:20px;
+margin-bottom:15px;
+">
+🌸 Score: 0 / 10
+</div>
+
+<div class="arcadeFrame">
+
+<div
+id="gameArea"
+style="
+position:relative;
+width:100%;
+height:420px;
+overflow:hidden;
+background:rgba(255,255,255,.10);
+border-radius:20px;
+border:8px solid #ff1493;
+box-shadow:
+0 0 0 4px #ff9ec8,
+0 0 25px rgba(255,20,147,.6);
+box-sizing:border-box;
+">
+
+
+<div
+id="basket"
+style="
+position:absolute;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+font-size:50px;
+user-select:none;
+">
+🧺
+</div>
+
+</div>
+
+</div>
+
+<div id="gameController">
+
+    <button
+id="leftBtn">
+◀
+</button>
+
+    <button
+id="rightBtn">
+▶
+</button>
+
+</div>
+
+
+
+
+<button
+id="level2Btn"
+onclick="openLevel2()"
+style="
+display:none;
+margin-top:20px;
+padding:14px 24px;
+border:none;
+border-radius:14px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+">
+
+➡ Continue to Level 2
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- MUSIC PAGE -->
+
+
+<div id="page-music"
+class="page flex-col items-center justify-center min-h-screen text-center px-6">
+
+<div class="bottom-nav">
+<button onclick="showPage('page-opened')" class="backBtn px-5 py-2 text-sm"
+style="background:rgba(255,255,255,.35);color:#880e4f;backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.4);">
+⬅ Back
+</button>
+
+<button onclick="showPage('page-home')" class="px-5 py-2 text-sm text-white"
+style="background:#ff2e74;">
+🏠 Home
+</button>
+</div>
+
+<h2 class="section-title mb-6">
+<span id="musicTitle" class="music-glow">🎵 THIS SONG REMINDS ME OF YOU 🎵</span>
+</h2>
+
+<div class="soft-card p-6 rounded-3xl max-w-2xl w-full">
+<iframe
+style="border-radius:20px"
+src="https://open.spotify.com/embed/track/0tCr7DoUBSdtdSl0rxZmct?utm_source=generator"
+width="100%"
+height="352"
+frameborder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+</div>
+
+<p id="musicSubtitle"  class="sub-title mt-5">
+🎶 Every time I hear this song, it reminds me of you. 💖
+</p>
+
+</div>
+
+
+<!-- EXIT PAGE -->
+
+
+<div id="page-exit"
+
+class="page flex-col items-center justify-center min-h-screen text-center px-6">
+
+
+<div class="bottom-nav">
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="backBtn px-5 py-2 text-sm"
+
+style="
+
+background:rgba(255,255,255,.35);
+
+color:#880e4f;
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.4);
+
+">
+
+
+⬅ Back
+
+
+</button>
+
+
+<button
+
+onclick="showPage('page-home')"
+
+class="px-5 py-2 text-sm text-white"
+
+style="background:#ff2e74;">
+
+
+🏠 Home
+
+
+</button>
+
+
+</div>
+
+
+<h1 class="section-title">
+
+ERROR
+
+</h1>
+
+
+<p class="sub-title mt-4">
+
+
+Wagg ka muna mag exitt
+
+<br>
+
+Open mo muna gift ko plss UwU
+
+<br>
+
+-Jj
+
+
+</p>
+
+
+</div>
+
+
+<script>
+
+
+const clickSound =
+
+document.getElementById("clickSound");
+
+
+const openSound =
+
+document.getElementById("openSound");
+
+
+const popSound =
+
+document.getElementById("popSound");
+
+const typingSound = document.getElementById("typingSound");
+typingSound.volume = 0.16;
+
+const errorSound =
+document.getElementById("errorSound");
+
+const notifySound =
+document.getElementById("notifySound");
+
+let isOpening = false;
+
+let typingStarted = false;
+let typingPaused = true;
+
+let messageSkipped = false;
+let player = null;
+
+let flowersUnlocked = false;
+let musicUnlocked = false;
+let currentLanguage = "fil";
+
+let basketX = 0;
+
+let level1Score = 0;
+let level1Goal = 10;
+let level1Running = false;
+
+let level1Spawner = null;
+let level1Countdown = null;
+const gameAudio =
+new (
+    window.AudioContext ||
+    window.webkitAudioContext
+)();
+let level1Lives = 3;
+const level1MaxLives = 3;
+let tutorialPage = 0;
+let gamePaused = false;
+let lastDpadSound = 0;
+let controlsInitialized = false;
+let gameMusicInterval = null;
+let musicStep = 0;
+
+let resumeCountdownTimer =
+null;
+
+const lang = {
+
+    en: {
+        giftUnlocked: "🎁 Gift Unlocked",
+        giftLocked: "🔒 Gift Locked",
+        language: "🌐 Language",
+        openNextGift: "Open your next gift to continue! 🎁",
+
+        flowerLocked: "Flowers are still locked!",
+        flowerLockedSub: "Open Gift #1 first hehe",
+
+        musicLocked: "Music Box is still locked!",
+        musicLockedSub: "Open Gift #2 first hehe",
+
+        messageLocked: "Message is still locked!",
+        messageLockedSub: "Open Gift #3 first hehe",
+
+        englishEnabled: "🇺🇸 English mode enabled!",
+        englishEnabledSub: "Interface language changed.",
+
+        filipinoEnabled: "🇵🇭 Filipino mode enabled!",
+        filipinoEnabledSub: "Napalitan ang wika ng interface.",
+        
+        flowersUnlocked: "🌸 Flowers are now unlocked!",
+        musicUnlocked: "🎵 Music Box is now unlocked!",
+        
+        playGameBtn: "🎮 Play a Game to Open Your Next Gift!",
+
+gameTitle: "🎮 Birthday Challenge",
+gameSubtitle: "Complete the challenge to unlock your next gift! 🎁",
+gamePlaceholder: "✨ Minigame coming soon... ✨",
+
+continueLevel2: "➡ Continue to Level 2",
+level1Finished: "🎉 Level 1 Finished!",
+level1FinishedSub: "Great job catching the petals!",
+level1FinishedTitle: "🌸 Level Complete",
+
+tutorialWelcomeTitle: "🌸 Welcome",
+tutorialWelcomeText: "Dahlia and Lily petals are falling from the sky. Catch them with your basket!",
+
+tutorialControlsTitle: "🧺 Controls",
+tutorialControlsText: "📱 Mobile: Drag your finger left and right.<br><br>💻 PC/Laptop: Move your mouse.",
+
+tutorialObjectiveTitle: "🎯 Objective",
+tutorialObjectiveText: "Catch 10 petals to complete Level 1.<br><br>Good luck! 🌸",
+
+nextBtn: "Next →",
+playBtn: "▶ PLAY",
+        
+    },
+
+    fil: {
+        giftUnlocked: "🎁 Regalo Nabuksan",
+        giftLocked: "🔒 Naka-lock ang Regalo",
+        language: "🌐 Wika",
+        openNextGift: "Buksan ang susunod na regalo para magpatuloy! 🎁",
+
+        flowerLocked: "Naka-lock pa ang mga bulaklak!",
+        flowerLockedSub: "Buksan mo muna ang Regalo #1 hehe",
+
+        musicLocked: "Naka-lock pa ang Music Box!",
+        musicLockedSub: "Buksan mo muna ang Regalo #2 hehe",
+
+        messageLocked: "Naka-lock pa ang Mensahe!",
+        messageLockedSub: "Buksan mo muna ang Regalo #3 hehe",
+
+        englishEnabled: "🇺🇸 English mode enabled!",
+        englishEnabledSub: "Napalitan ang wika sa English.",
+
+        filipinoEnabled: "🇵🇭 Filipino mode enabled!",
+        filipinoEnabledSub: "Napalitan ang wika ng interface.",
+        
+        flowersUnlocked: "🌸 Na-unlock na ang mga bulaklak!",
+        musicUnlocked: "🎵 Na-unlock na ang Music Box!",
+        
+        playGameBtn: "🎮 Maglaro Upang Mabuksan ang Susunod na Regalo!",
+
+gameTitle: "🎮 Hamon sa Kaarawan",
+gameSubtitle: "Tapusin ang hamon upang mabuksan ang susunod na regalo! 🎁",
+gamePlaceholder: "✨ Paparating na ang minigame... ✨",
+
+continueLevel2: "➡ Magpatuloy sa Level 2",
+level1Finished: "🎉 Tapos na ang Level 1!",
+level1FinishedSub: "Mahusay sa pagsalo ng mga talulot!",
+level1FinishedTitle: "🌸 Kumpleto ang Level",
+
+tutorialWelcomeTitle: "🌸 Maligayang Pagdating",
+tutorialWelcomeText: "Nahuhulog mula sa langit ang mga talulot ng Dahlia at Lily. Saluhin sila gamit ang iyong basket!",
+
+tutorialControlsTitle: "🧺 Kontrol",
+tutorialControlsText: "📱 Mobile: I-drag ang iyong daliri pakaliwa at pakanan.<br><br>💻 PC/Laptop: Igalaw ang iyong mouse.",
+
+tutorialObjectiveTitle: "🎯 Layunin",
+tutorialObjectiveText: "Sumalo ng 10 talulot upang matapos ang Level 1.<br><br>Good luck! 🌸",
+
+nextBtn: "Susunod →",
+playBtn: "▶ MAGLARO",
+        
+    }
+
+};
+
+const fullMessage = `
+
+
+Hello po, Lynlyn. Sorry for chatting you out of nowhere. I just really wanted to say sorry and let you know that I still feel guilty about what happened before. Hanggang ngayon kasi, naiisip ko pa rin siya at hindi ako mapakali. Sana hindi ka na galit sa’kin, and sana okay ka na rin.
+
+
+But anyways, besides that, HAPPY BIRTHDAY! 🥳
+
+I hope you enjoy your special day, Lynlyn. Kahit hindi man tayo gano’n ka-close or katagal magkakilala, I’ll still continue praying for your journey and happiness. I thank God for bringing you into this world, because dahil doon, naging classmate kita at nakilala kita.
+
+
+Ang dami kong memorable moments this past year, especially the day na sinayaw mo ako. To be honest, ikaw yung first girl na nakasayaw ko. Kilala kasi ako bilang mahiyain, kaya hindi ko talaga in-expect na makakasayaw ko yung crush ko. That became one of the most unforgettable and happiest memories of my life. Thank you for that.
+
+
+Ikaw rin yung first girl na binigyan ko ng bouquet. Grabe yung kaba ko noon and natatakot ako na baka hindi ko kayaning ibigay, or baka hindi mo tanggapin. Pero naglakas-loob ako, and you appreciated it. Thank you so much.
+
+
+Kurtlyn, gusto ko lang sabihin na you are a very special person in your own way. Maraming tao ang may iba’t ibang tingin sa’yo, pero para sa’kin, isa ka sa pinakamabait at pinaka-understanding na taong nakilala ko. Kahit minsan may mga problemang hinaharap tayo, iniisip ko na lang na nangyayari ang mga ito para may matutunan tayo at para mas lalo tayong tumatag.
+
+
+You may not know this, but for me, you’re truly one of a kind. Kahit simpleng pag-appreciate mo lang, sobrang saya ko na. Thank you for making the moments memorable. I never regretted the decisions I made, because meeting you became one of the best parts of my year.
+
+
+Hindi man kita lubos na kilala, pero you already proved to me how kind and genuine you are. If mabibigyan man ako ng chance, I’d still want to know you more deeply even your flaws because nobody is perfect naman.
+
+
+Ayun, masyado ko na ata napapahaba hahaha. Again, HAPPY BIRTHDAY, Lynlyn! 🎂
+
+Don’t forget to enjoy your day and celebrate because you truly deserve to be happy. Take care always, and I hope life treats you kindly. 🤍
+
+
+`;
+
+
+document.body.addEventListener(
+
+'touchstart',
+
+unlockAudio,
+
+{ once:true }
+
+);
+
+
+document.body.addEventListener(
+
+'click',
+
+unlockAudio,
+
+{ once:true }
+
+);
+
+
+function unlockAudio(){
+
+    [clickSound, openSound, popSound, notifySound].forEach(sound=>{
+
+        sound.muted = true;
+
+        sound.play()
+        .then(()=>{
+            sound.pause();
+            sound.currentTime = 0;
+            sound.muted = false;
+        })
+        .catch(()=>{});
+
+    });
+
+}
+
+function pauseGame(){
+
+    gamePaused = true;
+    
+    document.getElementById(
+    "gameArea"
+).classList.add(
+    "paused-animation"
+);
+    
+    
+    stopGameMusic();
+    
+    if(
+    resumeCountdownTimer
+){
+
+    clearInterval(
+        resumeCountdownTimer
+    );
+
+    resumeCountdownTimer =
+    null;
+
+}
+
+    stopMove();
+
+    const overlay =
+    document.getElementById(
+        "pauseOverlay"
+    );
+
+    overlay.innerHTML =
+    "❚❚ GAME PAUSED";
+
+    overlay.style.display =
+    "flex";
+
+}
+
+function playLevelFailSound(){
+
+    playGameSound(
+        600,
+        0.08
+    );
+
+    setTimeout(()=>{
+
+        playGameSound(
+            400,
+            0.08
+        );
+
+    },120);
+
+    setTimeout(()=>{
+
+        playGameSound(
+            200,
+            0.15
+        );
+
+    },240);
+
+}
+
+function playLevelCompleteSound(){
+
+    playGameSound(
+        700,
+        0.08
+    );
+
+    setTimeout(()=>{
+
+        playGameSound(
+            900,
+            0.08
+        );
+
+    },100);
+
+    setTimeout(()=>{
+
+        playGameSound(
+            1200,
+            0.12
+        );
+
+    },200);
+
+}
+
+function restorePauseOverlay(){
+
+    document.getElementById(
+        "pauseOverlay"
+    ).innerHTML =
+    "❚❚ GAME PAUSED";
+
+}
+
+function resumeGame(){
+
+    gamePaused = false;
+    
+    document.getElementById(
+    "gameArea"
+).classList.remove(
+    "paused-animation"
+);
+    
+    startGameMusic();
+
+    document.getElementById(
+        "pauseOverlay"
+    ).style.display =
+    "none";
+
+}
+
+
+
+function playClick(){
+
+
+clickSound.pause();
+
+clickSound.currentTime = 0;
+
+clickSound.play().catch(()=>{});
+
+
+}
+
+
+
+function playOpen(){
+
+    openSound.pause();
+
+    openSound.currentTime = 0;
+
+    openSound.volume = 1;
+
+    openSound.play().catch(()=>{});
+
+}
+
+
+function playPop(){
+
+
+popSound.pause();
+
+popSound.currentTime = 0;
+
+popSound.play().catch(()=>{});
+
+
+}
+
+function playError(){
+
+errorSound.pause();
+errorSound.currentTime = 0;
+errorSound.play().catch(()=>{});
+
+if(navigator.vibrate){
+    navigator.vibrate(200);
+}
+
+}
+
+function showNotification(
+message,
+subtitle = lang[currentLanguage].openNextGift,
+titleText = lang[currentLanguage].giftUnlocked
+){
+
+    const notify =
+    document.getElementById("giftNotification");
+
+    const text =
+    document.getElementById("giftNotificationText");
+    
+    const title =
+document.getElementById("giftNotificationTitle");
+    
+    const subtext =
+document.getElementById("giftNotificationSubtext");
+
+    const sound =
+    document.getElementById("notifySound");
+
+title.textContent = titleText;
+
+    text.textContent = message;
+
+subtext.textContent = subtitle;
+
+    notify.classList.add("show");
+
+    setTimeout(()=>{
+
+    sound.pause();
+    sound.currentTime = 0;
+
+    sound.play().catch(err=>{
+        console.log("Notify sound error:", err);
+    });
+
+},150);
+
+    setTimeout(()=>{
+
+        notify.classList.remove("show");
+
+    },3500);
+}
+
+function showPage(id){
+
+playClick();
+
+if(player){
+    player.stopVideo();
+}
+
+typingPaused = true;
+
+const current =
+
+document.querySelector('.page.active');
+
+
+const next =
+
+document.getElementById(id);
+
+
+if(current===next) return;
+
+
+/* STOP typing sound ONLY when leaving message page */
+if(current && current.id === "page-message"){
+typingSound.pause();
+}
+
+
+current.classList.remove('active');
+
+
+setTimeout(()=>{
+
+
+next.classList.add('active');
+
+
+/* RESUME typing sound when returning to message page */
+if(
+id === "page-message" &&
+typingStarted &&
+document.getElementById("typingText").classList.contains("typing-cursor")
+){
+typingSound.play().catch(()=>{});
+}
+
+
+},180);
+
+
+}
+
+
+function openFlowerPage(){
+
+    const btn =
+    document.getElementById("flowerBtn");
+
+    btn.classList.remove("lock-error");
+
+    if(!flowersUnlocked){
+
+        playError();
+
+const t = lang[currentLanguage];
+
+const notifyLang =
+currentLanguage === "en"
+? lang.fil
+: lang.en;
+
+showNotification(
+    notifyLang.flowerLocked,
+    notifyLang.flowerLockedSub,
+    notifyLang.giftLocked
+);
+
+        btn.classList.remove("lock-error");
+        void btn.offsetWidth;
+        btn.classList.add("lock-error");
+
+        return;
+    }
+
+    showPage('page-flower');
+}
+
+function openFlowerGame(){
+
+    playClick();
+
+    showPage('page-game');
+
+    showLevel1Tutorial();
+
+}
+
+function showLevel1Tutorial(){
+
+
+    tutorialPage = 1;
+    
+    const t =
+currentLanguage === "en"
+? lang.fil
+: lang.en;
+
+    document.getElementById(
+        "gameContent"
+    ).innerHTML = `
+
+    <div class="soft-card p-8 rounded-3xl">
+
+        <h2 style="
+font-size:32px;
+color:#ff5f9d;
+">
+🌸 FLOWER QUEST
+</h2>
+
+<p style="
+margin-top:20px;
+font-size:18px;
+">
+Welcome, Flower Collector!
+
+<br><br>
+
+Catch falling petals and
+unlock your next gift.
+</p>
+
+<div style="
+font-size:26px;
+margin-top:20px;
+">
+🎁
+</div>
+        
+
+<button
+onclick="
+playClick();
+nextTutorialPage();
+"
+style="
+margin-top:25px;
+padding:12px 24px;
+
+border:none;
+
+border-radius:16px;
+
+background:
+linear-gradient(
+180deg,
+#ff8fbc,
+#ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+Next →
+
+</button>
+
+    </div>
+
+    `;
+
+}
+
+function nextTutorialPage(){
+
+    if(tutorialPage === 1){
+
+        tutorialPage = 2;
+
+        document.getElementById(
+            "gameContent"
+        ).innerHTML = `
+
+        <div class="soft-card p-8 rounded-3xl">
+
+            <h2 style="
+font-size:30px;
+color:#ff5f9d;
+">
+🎮 CONTROLS
+</h2>
+
+<p style="
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+">
+
+◀ Move Left
+
+<br>
+
+▶ Move Right
+
+<br><br>
+
+Ⅱ Pause Game
+
+<br>
+
+► Resume Game
+
+</p>
+
+           <button
+onclick="
+playClick();
+showLevel1Tutorial();
+"
+style="
+margin-top:25px;
+margin-right:10px;
+padding:12px 24px;
+
+border:none;
+
+border-radius:16px;
+
+background:
+linear-gradient(
+180deg,
+#ff8fbc,
+#ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+← Back
+
+</button>
+
+<button
+onclick="
+playClick();
+nextTutorialPage();
+"
+style="
+margin-top:25px;
+padding:12px 24px;
+
+border:none;
+
+border-radius:16px;
+
+background:
+linear-gradient(
+180deg,
+#ff8fbc,
+#ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+Next →
+
+</button>
+
+        </div>
+
+        `;
+
+    }
+
+
+else if(tutorialPage === 2){
+
+    tutorialPage = 3;
+
+    document.getElementById(
+        "gameContent"
+    ).innerHTML = `
+
+    <div class="soft-card p-8 rounded-3xl">
+
+        <h2 style="
+font-size:30px;
+color:#ff5f9d;
+">
+🎯 MISSION
+</h2>
+
+<p style="
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+">
+
+🌸 Catch 10 Petals
+
+<br>
+
+❤️ You have 3 Lives
+
+<br>
+
+💔 Missing petals costs lives
+
+<br><br>
+
+🎁 Reward:
+
+Unlock Your Next Gift
+
+</p>
+
+        <button
+onclick="
+playClick();
+tutorialPage=1;
+nextTutorialPage();
+"
+style="
+margin-top:25px;
+margin-right:10px;
+padding:12px 24px;
+
+border:none;
+
+border-radius:16px;
+
+background:
+linear-gradient(
+180deg,
+#ff8fbc,
+#ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+← Back
+
+</button>
+
+<button
+onclick="
+playClick();
+
+startLevel1Countdown();
+"
+style="
+margin-top:25px;
+padding:12px 24px;
+
+border:none;
+
+border-radius:16px;
+
+background:
+linear-gradient(
+180deg,
+#ff8fbc,
+#ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+▶ PLAY
+
+</button>
+
+    </div>
+
+    `;
+
+}
+}
+
+function previousTutorialPage(){
+
+    tutorialPage--;
+
+    renderTutorialPage();
+
+}
+
+function startLevel1Countdown(){
+
+    let count = 3;
+    
+    if(
+    gameAudio.state ===
+    "suspended"
+){
+
+    gameAudio.resume();
+
+}
+    
+
+    document.getElementById(
+        "gameContent"
+    ).innerHTML = `
+
+    <div
+style="
+font-size:110px;
+font-weight:900;
+text-align:center;
+padding:80px;
+color:#ff5f9d;
+text-shadow:
+0 0 25px rgba(255,95,157,.35);
+">
+
+    <div
+style="
+font-size:18px;
+font-weight:bold;
+letter-spacing:3px;
+color:#ff5f9d;
+margin-bottom:10px;
+">
+LEVEL 1
+</div>
+
+<div
+style="
+font-size:28px;
+font-weight:bold;
+color:#880e4f;
+margin-bottom:25px;
+">
+GET READY
+</div>
+
+<span id="countdownNumber">
+3
+</span>
+
+    </div>
+
+    `;
+    
+    playCountdownBeep(500);
+
+    level1Countdown =
+setInterval(()=>{
+
+        count--;
+
+        if(count > 0){
+
+            const num =
+document.getElementById(
+    "countdownNumber"
+);
+
+num.textContent =
+count;
+
+if(count === 2){
+
+    playCountdownBeep(700);
+
+}
+
+else if(count === 1){
+
+    playCountdownBeep(1000);
+
+}
+
+num.style.transform =
+"scale(1.4)";
+
+num.style.textShadow =
+"0 0 30px rgba(255,95,157,.8)";
+
+setTimeout(()=>{
+
+    num.style.transform =
+    "scale(1)";
+    
+    num.style.textShadow =
+"0 0 15px rgba(255,95,157,.35)";
+
+},150);
+
+num.style.transition =
+".15s";
+
+if(count === 2){
+
+    num.style.color =
+    "#ff9800";
+
+}
+
+if(count === 1){
+
+    num.style.color =
+    "#f44336";
+
+}
+
+        }
+
+        else if(count === 0){
+
+            const num =
+document.getElementById(
+    "countdownNumber"
+);
+
+num.textContent =
+"GO!";
+
+playGoSound();
+
+num.style.color =
+"#4caf50";
+
+if(window.innerWidth <= 768){
+    num.style.fontSize = "90px";
+}else{
+    num.style.fontSize = "130px";
+}
+
+        }
+
+        else{
+
+            clearInterval(
+    level1Countdown
+);
+
+level1Countdown = null;
+
+            restoreLevel1Game();
+            
+            setupControls();
+
+            setupLevel1();
+            
+            startGameMusic();
+
+        }
+
+    },1000);
+
+}
+
+function playGoSound(){
+
+    const audioCtx =
+    new (
+        window.AudioContext ||
+        window.webkitAudioContext
+    )();
+
+    const osc =
+    audioCtx.createOscillator();
+
+    const gain =
+    audioCtx.createGain();
+
+    osc.type =
+    "square";
+
+    osc.frequency.setValueAtTime(
+        900,
+        audioCtx.currentTime
+    );
+
+    osc.frequency.linearRampToValueAtTime(
+        1400,
+        audioCtx.currentTime + 0.15
+    );
+
+    osc.connect(gain);
+
+    gain.connect(
+        audioCtx.destination
+    );
+
+    gain.gain.value =
+    0.08;
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime + 0.2
+    );
+
+}
+
+function playGameSound(
+    freq,
+    duration = 0.08,
+    type = "square"
+){
+
+    const audioCtx =
+gameAudio;
+
+if(
+    audioCtx.state ===
+    "suspended"
+){
+
+    audioCtx.resume();
+
+}
+
+    const osc =
+    audioCtx.createOscillator();
+
+    const gain =
+    audioCtx.createGain();
+
+    osc.type =
+    type;
+
+    osc.frequency.value =
+    freq;
+
+    osc.connect(gain);
+
+    gain.connect(
+        audioCtx.destination
+    );
+
+    gain.gain.value =
+    0.06;
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime +
+        duration
+    );
+    
+    osc.onended = ()=>{
+
+    osc.disconnect();
+
+    gain.disconnect();
+
+};
+
+}
+
+function playMusicNote(freq){
+
+    const audioCtx =
+    gameAudio;
+
+    if(
+        audioCtx.state ===
+        "suspended"
+    ){
+
+        audioCtx.resume();
+
+    }
+
+    const osc =
+    audioCtx.createOscillator();
+
+    const gain =
+    audioCtx.createGain();
+
+    osc.type =
+    "square";
+
+    osc.frequency.value =
+    freq;
+
+    osc.connect(gain);
+
+    gain.connect(
+        audioCtx.destination
+    );
+
+    gain.gain.value =
+    0.025;
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime +
+        0.18
+    );
+
+    osc.onended = ()=>{
+
+        osc.disconnect();
+        gain.disconnect();
+
+    };
+
+}
+
+function startGameMusic(){
+
+    if(gameMusicInterval) return;
+
+    const melody = [
+        523,587,659,587,
+        523,587,698,659,
+        587,523,494,523
+    ];
+
+    musicStep = 0;
+
+    gameMusicInterval = setInterval(()=>{
+
+        if(gamePaused) return;
+
+        playMusicNote(
+    melody[musicStep]
+);
+
+        musicStep++;
+
+        if(
+            musicStep >=
+            melody.length
+        ){
+            musicStep = 0;
+        }
+
+    },250);
+
+}
+
+function stopGameMusic(){
+
+    if(gameMusicInterval){
+
+        clearInterval(
+            gameMusicInterval
+        );
+
+        gameMusicInterval = null;
+
+    }
+
+}
+
+function playCountdownBeep(freq){
+
+    const audioCtx =
+    gameAudio;
+
+    const osc =
+    audioCtx.createOscillator();
+
+    const gain =
+    audioCtx.createGain();
+
+    osc.type =
+    "square";
+
+    osc.frequency.value =
+    freq;
+
+    osc.connect(gain);
+
+    gain.connect(
+        audioCtx.destination
+    );
+
+    gain.gain.value =
+    0.08;
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime + 0.12
+    );
+
+}
+
+
+function restoreLevel1Game(){
+
+gamePaused = false;
+
+stopMove();
+
+    document.getElementById(
+        "gameContent"
+    ).innerHTML = `
+
+    <div id="level1Container">
+
+
+    <div class="arcadeFrame">
+
+<div id="gameArea">
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<div class="gardenFlowers">
+    🌸🌷🌼🌸
+</div>
+
+<div class="sakuraTree">
+
+    <div class="treeLeaves"></div>
+
+    <div class="branch1"></div>
+
+    <div class="branch2"></div>
+
+    <div class="treeTrunk"></div>
+
+</div>
+
+<div id="pauseOverlay">
+
+    ❚❚ GAME PAUSED
+
+</div>
+
+<div id="gameHUD">
+
+<div
+    id="levelIndicator"
+    style="
+    font-weight:bold;
+    font-size:14px;
+    margin-bottom:0;
+    color:#880e4f;
+    ">
+    🌸 Level 1 / 3
+    </div>
+
+    
+    <div
+id="level1Lives"
+style="
+font-size:14px;
+margin-bottom:0;
+">
+
+<span id="life1">❤️</span>
+<span id="life2">❤️</span>
+<span id="life3">❤️</span>
+
+</div>
+
+    <div
+    id="level1Score"
+    style="
+    font-weight:bold;
+    font-size:14px;
+    margin-bottom:0;
+    ">
+    🌸 Score: 0 / 10
+</div>
+
+<div class="scoreBar">
+
+    <div
+        id="scoreFill"
+        class="scoreFill">
+    </div>
+
+</div>
+
+</div>
+
+        <div
+        id="basket"
+        style="
+        position:absolute;
+        bottom:15px;
+        left:50%;
+        transform:translateX(-50%);
+        font-size:50px;
+        user-select:none;
+        ">
+        🧺
+        </div>
+
+    </div>
+
+</div>
+
+<div id="gameController">
+
+    <div id="systemButtons">
+
+        <button id="pauseBtn">
+PAUSE
+</button>
+
+<button id="resumeBtn">
+PLAY
+</button>
+
+    </div>
+
+    <div id="controllerRow">
+
+        <div id="dpad">
+
+            <button class="dummyBtn">
+            ▲
+            </button>
+
+            <div class="dpadMiddle">
+
+                <button id="leftBtn">
+                ◀
+                </button>
+
+                <button class="centerBtn">
+                ●
+                </button>
+
+                <button id="rightBtn">
+                ▶
+                </button>
+
+            </div>
+
+            <button class="dummyBtn">
+            ▼
+            </button>
+
+        </div>
+
+        <div id="actionButtons">
+
+            <button class="actionBtn">
+            🅐
+            </button>
+
+            <button class="actionBtn">
+            🅑
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <button
+    id="level2Btn"
+    onclick="openLevel2()"
+    style="
+    display:none;
+    margin-top:20px;
+    padding:14px 24px;
+    border:none;
+    border-radius:14px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    ">
+
+    ➡ Continue to Level 2
+
+    </button>
+
+    `;
+
+}
+
+
+function enableMobileGameMode(){
+
+    if(!isMobile()) return;
+
+    const container =
+    document.getElementById(
+        "level1Container"
+    );
+
+    if(container){
+
+        container.classList.add(
+            "mobileGameMode"
+        );
+
+    }
+
+}
+
+function disableMobileGameMode(){
+
+    document.body.style.overflow =
+    "";
+    
+
+    const container =
+    document.getElementById(
+        "level1Container"
+    );
+
+    if(container){
+
+        container.classList.remove(
+            "mobileGameMode"
+        );
+
+    }
+
+}
+
+function isMobile(){
+
+    return window.innerWidth <= 768;
+
+}
+
+function setupControls(){
+
+const leftBtn =
+document.getElementById(
+    "leftBtn"
+);
+
+const rightBtn =
+document.getElementById(
+    "rightBtn"
+);
+
+const pauseBtn =
+document.getElementById(
+    "pauseBtn"
+);
+
+const resumeBtn =
+document.getElementById(
+    "resumeBtn"
+);
+
+pauseBtn.addEventListener(
+    "click",
+    ()=>{
+
+        playGameSound(
+    350,
+    0.10,
+    "triangle"
+);
+
+        pauseGame();
+
+    }
+);
+
+resumeBtn.addEventListener(
+    "click",
+    ()=>{
+
+        playGameSound(
+            900,
+            0.10,
+            "triangle"
+        );
+
+        startResumeCountdown();
+
+    }
+);
+
+leftBtn.addEventListener(
+    "touchstart",
+    ()=>{
+
+        const now = Date.now();
+
+if(
+    now - lastDpadSound > 80
+){
+
+    playGameSound(
+        650,
+        0.03,
+        "triangle"
+    );
+
+    lastDpadSound = now;
+
+}
+
+        startMoveLeft();
+
+    }
+);
+
+leftBtn.addEventListener(
+    "touchend",
+    stopMove
+);
+
+rightBtn.addEventListener(
+    "touchstart",
+    ()=>{
+
+        const now = Date.now();
+
+if(
+    now - lastDpadSound > 80
+){
+
+    playGameSound(
+        650,
+        0.03,
+        "triangle"
+    );
+
+    lastDpadSound = now;
+
+}
+
+        startMoveRight();
+
+    }
+);
+
+rightBtn.addEventListener(
+    "touchend",
+    stopMove
+);
+
+leftBtn.addEventListener(
+    "mousedown",
+    ()=>{
+
+        const now = Date.now();
+
+if(
+    now - lastDpadSound > 80
+){
+
+    playGameSound(
+        650,
+        0.03,
+        "triangle"
+    );
+
+    lastDpadSound = now;
+
+}
+
+        startMoveLeft();
+
+    }
+);
+
+leftBtn.addEventListener(
+    "mouseup",
+    stopMove
+);
+
+rightBtn.addEventListener(
+    "mousedown",
+    ()=>{
+
+        const now = Date.now();
+
+if(
+    now - lastDpadSound > 80
+){
+
+    playGameSound(
+        650,
+        0.03,
+        "triangle"
+    );
+
+    lastDpadSound = now;
+
+}
+
+        startMoveRight();
+
+    }
+);
+
+rightBtn.addEventListener(
+    "mouseup",
+    stopMove
+);
+
+}
+
+
+
+function setupLevel1(){
+
+if(isMobile()){
+
+    enableMobileGameMode();
+
+}
+
+gamePaused = false;
+
+if(
+    resumeCountdownTimer
+){
+
+    clearInterval(
+        resumeCountdownTimer
+    );
+
+    resumeCountdownTimer =
+    null;
+
+}
+
+const overlay =
+document.getElementById(
+    "pauseOverlay"
+);
+
+if(overlay){
+
+    overlay.style.display =
+    "none";
+
+}
+
+    const gameArea =
+    document.getElementById("gameArea");
+    
+    enableMobileGameMode();
+
+    const basket =
+    document.getElementById("basket");
+
+level1Score = 0;
+
+level1Lives = 3;
+
+
+document.getElementById(
+    "life1"
+).textContent = "❤️";
+
+document.getElementById(
+    "life2"
+).textContent = "❤️";
+
+document.getElementById(
+    "life3"
+).textContent = "❤️";
+
+document.getElementById(
+    "level1Score"
+).textContent =
+"🌸 Score: 0 / 10";
+
+document.getElementById(
+    "level2Btn"
+).style.display =
+"none";
+
+    basketX =
+    gameArea.offsetWidth / 2;
+
+    basket.style.left =
+    basketX + "px";
+    
+level1Running = true;
+
+if(level1Spawner){
+
+    clearInterval(
+        level1Spawner
+    );
+
+}
+
+level1Spawner =
+setInterval(()=>{
+
+    if(level1Running &&
+       !gamePaused){
+
+        spawnPetal();
+
+    }
+
+}, window.innerWidth <= 768 ? 1200 : 1000);
+
+    function moveBasket(clientX){
+
+        const rect =
+        gameArea.getBoundingClientRect();
+
+        basketX =
+        clientX - rect.left;
+
+        if(basketX < 30)
+        basketX = 30;
+
+        if(basketX > rect.width - 30)
+        basketX = rect.width - 30;
+
+        basket.style.left =
+        basketX + "px";
+    }
+
+    
+
+}
+
+function startResumeCountdown(){
+
+if(
+    resumeCountdownTimer
+){
+    return;
+}
+
+    let count = 3;
+
+    const overlay =
+    document.getElementById(
+        "pauseOverlay"
+    );
+
+    overlay.innerHTML = `
+
+    <div
+    id="resumeCountdown"
+    style="
+    font-size:100px;
+    font-weight:900;
+    color:white;
+    text-align:center;
+    text-shadow:
+    0 0 25px rgba(255,255,255,.5);
+    ">
+    3
+    </div>
+
+    `;
+
+    playCountdownBeep(500);
+
+    resumeCountdownTimer =
+setInterval(()=>{
+
+        count--;
+
+        const num =
+        document.getElementById(
+            "resumeCountdown"
+        );
+
+        if(count > 0){
+
+            num.textContent =
+            count;
+
+            if(count === 2)
+            playCountdownBeep(700);
+
+            if(count === 1)
+            playCountdownBeep(1000);
+
+        }
+
+        else if(count === 0){
+
+            num.textContent =
+            "GO!";
+
+            playGoSound();
+
+        }
+
+            else{
+
+    clearInterval(
+    resumeCountdownTimer
+);
+
+resumeCountdownTimer =
+null;
+
+    restorePauseOverlay();
+
+    resumeGame();
+
+}
+
+    },1000);
+
+}
+
+function spawnPetal(){
+
+    if(!level1Running)
+    return;
+
+    const gameArea =
+    document.getElementById("gameArea");
+
+    const petal =
+    document.createElement("div");
+
+    const petals = [
+        "🌸",
+        "💮"
+    ];
+
+    petal.textContent =
+    petals[Math.floor(
+        Math.random() * petals.length
+    )];
+
+    petal.style.position =
+    "absolute";
+
+    petal.style.fontSize =
+window.innerWidth <= 768
+? "28px"
+: "40px";
+
+    const hud =
+document.getElementById(
+    "gameHUD"
+);
+
+let y =
+hud.offsetHeight + 10;
+
+    petal.style.top =
+    y + "px";
+
+    petal.style.left =
+    Math.random() *
+    (gameArea.offsetWidth - 40)
+    + "px";
+
+    gameArea.appendChild(
+        petal
+    );
+
+    const fall =
+setInterval(()=>{
+
+if(gamePaused)
+    return;
+    
+    y += window.innerWidth <= 768 ? 2 : 4;
+
+    petal.style.top =
+    y + "px";
+
+    const basket =
+    document.getElementById(
+        "basket"
+    );
+
+    const petalRect =
+    petal.getBoundingClientRect();
+
+    const basketRect =
+    basket.getBoundingClientRect();
+
+    const caught =
+
+        petalRect.bottom >=
+        basketRect.top &&
+
+        petalRect.left <=
+        basketRect.right &&
+
+        petalRect.right >=
+        basketRect.left;
+
+    if(caught){
+    
+    if(!level1Running)
+return;
+
+        clearInterval(fall);
+
+        petal.remove();
+        
+        const plusOne =
+document.createElement("div");
+
+plusOne.textContent =
+"+1 " +
+petal.textContent;
+
+plusOne.style.position =
+"absolute";
+
+plusOne.style.fontSize =
+"24px";
+
+plusOne.style.fontWeight =
+"bold";
+
+plusOne.style.zIndex =
+"50";
+
+plusOne.style.left =
+petal.style.left;
+
+plusOne.style.top =
+petal.style.top;
+
+gameArea.appendChild(
+    plusOne
+);
+
+let floatY =
+parseFloat(
+    plusOne.style.top
+);
+
+const startY =
+floatY;
+
+const floatAnim =
+setInterval(()=>{
+
+if(gamePaused)
+    return;
+
+    floatY -= 2;
+    
+
+    plusOne.style.top =
+    floatY + "px";
+    
+    if(floatY <= startY - 80){
+
+    clearInterval(
+        floatAnim
+    );
+
+    plusOne.remove();
+
+}
+
+}, window.innerWidth <= 768 ? 24 : 16);
+
+        playGameSound(
+    1200,
+    0.05
+);
+        level1Score++;
+
+document.getElementById(
+    "level1Score"
+).textContent =
+"🌸 Score: " +
+level1Score +
+" / " +
+level1Goal;
+
+document.getElementById(
+    "scoreFill"
+).style.width =
+(level1Score / level1Goal * 100) + "%";
+        
+        if(level1Score >= level1Goal){
+
+    finishLevel1();
+
+}
+
+
+        return;
+    }
+
+    if(y >
+gameArea.offsetHeight){
+
+    clearInterval(fall);
+
+    if(
+        !petal.parentElement ||
+        !level1Running
+    ){
+        return;
+    }
+
+    petal.remove();
+    
+    showMissText();
+
+shakeGameArea();
+
+level1Lives--;
+    
+
+if(level1Lives === 2){
+
+flyBrokenHeart(2);
+
+    document.getElementById(
+    "life3"
+).textContent =
+"🤍";
+
+}
+
+else if(level1Lives === 1){
+
+flyBrokenHeart(1);
+
+    document.getElementById(
+    "life2"
+).textContent =
+"🤍";
+
+}
+
+else if(level1Lives <= 0){
+
+flyBrokenHeart(0);
+
+    document.getElementById(
+    "life1"
+).textContent =
+"🤍";
+
+let failDelay = 700;
+
+const failTimer =
+setInterval(()=>{
+
+    if(gamePaused)
+    return;
+
+    failDelay -= 16;
+
+    if(failDelay <= 0){
+
+        clearInterval(
+            failTimer
+        );
+
+        failLevel1();
+
+    }
+
+},16);
+
+}
+
+}
+
+
+},16);
+
+}
+
+function moveBasketLeft(){
+
+if(gamePaused)
+    return;
+
+    const basket =
+    document.getElementById(
+        "basket"
+    );
+
+    let x =
+    basket.offsetLeft - 10;
+
+    if(x < 25)
+        x = 25;
+
+    basket.style.left =
+    x + "px";
+
+}
+
+function moveBasketRight(){
+
+if(gamePaused)
+    return;
+
+    const basket =
+    document.getElementById(
+        "basket"
+    );
+
+    const gameArea =
+    document.getElementById(
+        "gameArea"
+    );
+
+    let x =
+    basket.offsetLeft + 10;
+
+    const maxX =
+    gameArea.offsetWidth - 25;
+
+    if(x > maxX)
+        x = maxX;
+
+    basket.style.left =
+    x + "px";
+
+}
+
+let moveInterval = null;
+
+function startMoveLeft(){
+
+if(gamePaused)
+    return;
+
+    stopMove();
+
+    moveInterval =
+    setInterval(
+        moveBasketLeft,
+        20
+    );
+
+}
+
+function startMoveRight(){
+
+if(gamePaused)
+    return;
+
+    stopMove();
+
+    moveInterval =
+    setInterval(
+        moveBasketRight,
+        20
+    );
+
+}
+
+function stopMove(){
+
+    clearInterval(
+        moveInterval
+    );
+
+    moveInterval = null;
+
+}
+
+function stopLevel1(){
+
+stopGameMusic();
+
+    level1Running = false;
+    
+    if(level1Countdown){
+
+    clearInterval(
+        level1Countdown
+    );
+
+    level1Countdown = null;
+
+}
+   
+    if(level1Spawner){
+
+        clearInterval(
+            level1Spawner
+        );
+
+        level1Spawner = null;
+
+    }
+    
+    const petals =
+document.querySelectorAll(
+    "#gameArea div"
+);
+
+petals.forEach(petal=>{
+
+    if(petal.id !== "basket"){
+
+        petal.remove();
+
+    }
+
+});
+
+}
+
+function failLevel1(){
+
+playLevelFailSound();
+
+  stopLevel1();
+
+    document.getElementById(
+        "gameContent"
+    ).innerHTML = `
+
+    <div class="soft-card p-8 rounded-3xl">
+
+        <h2 style="
+font-size:34px;
+color:#d32f2f;
+margin-bottom:10px;
+">
+💔 LEVEL FAILED
+</h2>
+
+<p style="
+margin-top:10px;
+font-size:18px;
+opacity:.85;
+">
+You ran out of lives.
+</p>
+
+<div style="
+font-size:28px;
+margin-top:20px;
+margin-bottom:20px;
+">
+🤍 🤍 🤍
+</div>
+
+<button
+onclick="
+playClick();
+restoreLevel1Game();
+startLevel1Countdown();
+"
+style="
+margin-top:25px;
+padding:12px 24px;
+border:none;
+border-radius:12px;
+
+background:
+linear-gradient(
+    180deg,
+    #ff8fbc,
+    #ff5f9d
+);
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:
+0 6px 16px rgba(255,95,157,.35),
+inset 0 2px 0 rgba(255,255,255,.45);
+">
+
+TRY AGAIN
+
+</button>
+
+    </div>
+
+    `;
+
+}
+
+function flyBrokenHeart(
+    livesLeft
+){
+
+playHeartBreakSound();
+
+    const flyingHeart =
+    document.createElement("div");
+
+    flyingHeart.textContent =
+    "💔";
+
+    flyingHeart.style.position =
+"absolute";
+
+    flyingHeart.style.fontSize =
+    "32px";
+
+    flyingHeart.style.zIndex =
+    "50";
+
+    let heartElement;
+
+if(livesLeft === 2){
+
+    heartElement =
+    document.getElementById(
+        "life3"
+    );
+
+}
+
+else if(livesLeft === 1){
+
+    heartElement =
+    document.getElementById(
+        "life2"
+    );
+
+}
+
+else{
+
+    heartElement =
+    document.getElementById(
+        "life1"
+    );
+
+}
+
+const heartRect =
+heartElement.getBoundingClientRect();
+
+const gameRect =
+gameArea.getBoundingClientRect();
+
+
+flyingHeart.style.left =
+(
+    heartRect.left -
+    gameRect.left +
+    heartRect.width / 2
+) + "px";
+
+flyingHeart.style.top =
+(
+    heartRect.top -
+    gameRect.top
+) + "px";
+
+    gameArea.appendChild(
+    flyingHeart
+);
+
+    let heartY =
+    parseFloat(
+        flyingHeart.style.top
+    );
+    
+    const startHeartY =
+heartY;
+
+    const heartAnim =
+setInterval(()=>{
+
+    if(gamePaused)
+    return;
+
+    heartY -= 2;
+
+    flyingHeart.style.top =
+    heartY + "px";
+    
+    if(heartY <= startHeartY - 80){
+
+    clearInterval(
+        heartAnim
+    );
+
+    flyingHeart.remove();
+
+}
+
+},16);
+
+
+}
+
+function playHeartBreakSound(){
+
+    const audioCtx =
+    new (
+        window.AudioContext ||
+        window.webkitAudioContext
+    )();
+
+    const osc =
+    audioCtx.createOscillator();
+
+    const gain =
+    audioCtx.createGain();
+
+    osc.type =
+    "sawtooth";
+
+    osc.frequency.setValueAtTime(
+        500,
+        audioCtx.currentTime
+    );
+
+    osc.frequency.linearRampToValueAtTime(
+        180,
+        audioCtx.currentTime + 0.18
+    );
+
+    osc.connect(gain);
+
+    gain.connect(
+        audioCtx.destination
+    );
+
+    gain.gain.value =
+    0.08;
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime + 0.18
+    );
+
+}
+
+function showMissText(){
+
+    const miss =
+    document.createElement("div");
+
+    miss.textContent =
+    "MISS!";
+
+    miss.style.position =
+    "absolute";
+
+    miss.style.left =
+    "50%";
+
+    miss.style.top =
+    "50%";
+
+    miss.style.transform =
+    "translate(-50%,-50%)";
+
+    miss.style.fontSize =
+    "32px";
+
+    miss.style.fontWeight =
+    "bold";
+
+    miss.style.color =
+    "#ff4f9a";
+
+    miss.style.textShadow =
+    "0 0 10px rgba(255,255,255,.8)";
+
+    miss.style.zIndex =
+    "100";
+
+    gameArea.appendChild(
+        miss
+    );
+    
+    let missY = 50;
+
+const missAnim =
+setInterval(()=>{
+
+    if(gamePaused)
+    return;
+
+    missY -= 1.5;
+
+    miss.style.top =
+    missY + "%";
+
+    miss.style.opacity =
+    miss.style.opacity || 1;
+
+    miss.style.opacity =
+    parseFloat(
+        miss.style.opacity
+    ) - 0.03;
+
+    if(
+        parseFloat(
+            miss.style.opacity
+        ) <= 0
+    ){
+
+        clearInterval(
+            missAnim
+        );
+
+        miss.remove();
+
+    }
+
+},16);
+
+}
+
+function shakeGameArea(){
+
+    let shakes = 0;
+
+    const shake =
+    setInterval(()=>{
+
+        if(gamePaused)
+        return;
+
+        shakes++;
+
+        gameArea.style.transform =
+        shakes % 2 === 0
+        ? "translateX(-6px)"
+        : "translateX(6px)";
+
+        if(shakes >= 8){
+
+            clearInterval(
+                shake
+            );
+
+            gameArea.style.transform =
+            "";
+
+        }
+
+    },30);
+
+}
+
+
+function finishLevel1(){
+
+stopGameMusic();
+
+    level1Running = false;
+
+    if(level1Spawner){
+
+        clearInterval(
+            level1Spawner
+        );
+
+    }
+    
+    const petals =
+document.querySelectorAll(
+    "#gameArea div"
+);
+
+petals.forEach(petal=>{
+
+    if(petal.id !== "basket"){
+
+        petal.remove();
+
+    }
+
+});
+
+    createConfettiExplosion();
+    playLevelCompleteSound();
+    showLevelCompleteOverlay();
+
+    showNotification(
+        "🎉 Level 1 Finished!",
+        "Great job catching the petals!",
+        "🌸 Level Complete"
+    );
+
+}
+
+function showLevelCompleteOverlay(){
+
+    const overlay =
+    document.createElement("div");
+
+    overlay.id =
+    "levelCompleteOverlay";
+
+    overlay.innerHTML = `
+
+    <div class="completeBox">
+
+        <div class="completeTitle">
+
+            🌸 LEVEL COMPLETE 🌸
+
+        </div>
+
+        <div class="completeSub">
+
+            Amazing Job!
+
+        </div>
+
+        <button
+        class="continueBtn"
+        onclick="openLevel2()">
+
+        ➡ LEVEL 2
+
+        </button>
+
+    </div>
+
+    `;
+
+    gameArea.appendChild(
+        overlay
+    );
+
+}
+
+function openMusicPage(){
+
+    const btn =
+    document.getElementById("musicBtn");
+
+    btn.classList.remove("lock-error");
+
+    if(!musicUnlocked){
+
+        playError();
+        
+       if(currentLanguage === "en"){
+
+    showNotification(
+        lang.fil.musicLocked,
+        lang.fil.musicLockedSub,
+        lang.fil.giftLocked
+    );
+
+}else{
+
+    showNotification(
+        lang.en.musicLocked,
+        lang.en.musicLockedSub,
+        lang.en.giftLocked
+    );
+
+}
+
+        btn.classList.remove("lock-error");
+        void btn.offsetWidth;
+        btn.classList.add("lock-error");
+
+        return;
+    }
+
+    showPage('page-music');
+}
+
+function startTypingEffect(){
+
+    if(typingStarted) return;
+
+    typingStarted = true;
+    typingPaused = false;
+    messageSkipped = false;
+    
+    document.getElementById(
+"skipMessageBtn"
+).style.display = "inline-block";
+
+    const textElement =
+    document.getElementById(
+    "typingText"
+    );
+
+
+textElement.innerHTML = "";
+
+
+let i = 0;
+
+
+const speed = 18;
+
+
+function type(){
+
+if(messageSkipped){
+    return;
+}
+
+    if(typingPaused){
+        setTimeout(type,100);
+        return;
+    }
+
+    if(i < fullMessage.length){
+
+
+textElement.innerHTML +=
+
+fullMessage.charAt(i);
+
+if(
+i % 3 === 0 &&
+fullMessage.charAt(i).trim() !== "" &&
+document.getElementById("page-message").classList.contains("active")
+){
+typingSound.currentTime = 0;
+typingSound.play().catch(()=>{});
+}
+
+i++;
+
+let delay = speed;
+const currentChar = fullMessage.charAt(i-1);
+
+if(".!?".includes(currentChar)) delay = 320;
+else if(",;:".includes(currentChar)) delay = 180;
+else if(currentChar === "\n") delay = 250;
+else delay = speed + Math.random()*20;
+
+setTimeout(type, delay);
+
+
+}else{
+
+    textElement.classList.remove(
+    "typing-cursor"
+    );
+
+    typingSound.pause();
+    typingSound.currentTime = 0;
+
+    const btn =
+document.getElementById(
+"doneReadingBtn"
+);
+
+btn.style.display = "block";
+
+btn.animate(
+[
+    {
+        opacity:0,
+        transform:"translateY(20px)"
+    },
+    {
+        opacity:1,
+        transform:"translateY(0)"
+    }
+],
+{
+    duration:600,
+    easing:"ease-out"
+}
+);
+
+}
+
+
+}
+
+
+type();
+
+
+}
+
+function openLevel2(){
+
+    showNotification(
+        "🌸 Level 2",
+        "Coming soon!",
+        "🎮 Next Challenge"
+    );
+
+}
+
+
+function openMessage(){
+
+
+playClick();
+
+
+const envelope =
+
+document.getElementById(
+
+"messageEnvelope"
+
+);
+
+
+envelope.animate([
+
+
+{
+
+transform:"scale(1)",
+
+opacity:1
+
+},
+
+
+{
+
+transform:"scale(1.15)",
+
+opacity:0
+
+}
+
+
+],{
+
+
+duration:600,
+
+easing:"ease",
+
+fill:"forwards"
+
+
+});
+
+
+setTimeout(()=>{
+
+
+envelope.getAnimations().forEach(
+
+animation => animation.cancel()
+
+);
+
+
+showPage('page-message');
+
+
+
+
+
+},600);
+
+
+}
+
+
+function handleOpenGift(){
+
+
+if(isOpening) return;
+
+
+isOpening = true;
+
+
+playClick();
+unlockAudio();
+
+
+const closed =
+
+document.getElementById("giftClosed");
+
+
+const loading =
+
+document.getElementById("giftLoading");
+
+
+const loadingBar =
+
+document.getElementById("loadingBar");
+
+
+const loadingPercent =
+
+document.getElementById("loadingPercent");
+
+
+closed.style.opacity = "0";
+
+
+loading.classList.remove("hidden");
+
+loading.classList.add("flex");
+
+
+loadingBar.style.width = "0%";
+
+loadingPercent.innerText = "0%";
+
+
+playOpen();
+
+
+let progress = 0;
+
+
+const interval = setInterval(()=>{
+
+
+progress += 4;
+
+
+loadingBar.style.width =
+
+progress + "%";
+
+
+loadingPercent.innerText =
+
+progress + "%";
+
+
+if(progress >= 100){
+
+
+clearInterval(interval);
+
+
+setTimeout(()=>{
+
+
+loading.classList.remove("flex");
+
+loading.classList.add("hidden");
+
+
+closed.src =
+
+"https://media.istockphoto.com/id/499602380/photo/blue-open-gift-box-with-white-bow.jpg?s=612x612&w=0&k=20&c=ERmgf1yTZyPDvy8iY8bMO4Wr03dHAtBrFW9S-cvSoB0=";
+
+
+closed.style.opacity = "1";
+
+
+playPop();
+
+
+createConfettiExplosion();
+
+
+},200);
+
+
+}
+
+
+},70);
+
+
+setTimeout(()=>{
+
+
+showPage("page-opened");
+
+
+closed.src =
+
+"https://www.candigifts.co.uk/user/products/large/cat-triangle.jpg";
+
+
+isOpening = false;
+
+
+},3200);
+
+
+}
+
+function skipMessage(){
+
+messageSkipped = true;
+
+    const textElement =
+    document.getElementById(
+    "typingText"
+    );
+
+    textElement.innerHTML =
+    fullMessage;
+
+    typingPaused = true;
+
+    typingSound.pause();
+    typingSound.currentTime = 0;
+
+    textElement.classList.remove(
+    "typing-cursor"
+    );
+
+    document.getElementById(
+    "skipMessageBtn"
+    ).style.display = "none";
+
+    document.getElementById(
+    "doneReadingBtn"
+    ).style.display = "block";
+
+}
+
+
+function createConfettiExplosion(){
+
+
+const colors=[
+
+"#ff4f87",
+
+"#ffd700",
+
+"#7c4dff",
+
+"#00e5ff",
+
+"#69f0ae",
+
+"#ff1744"
+
+];
+
+
+for(let i=0;i<70;i++){
+
+
+const confetti =
+
+document.createElement("div");
+
+
+document.body.appendChild(
+
+confetti
+
+);
+
+
+confetti.style.position =
+
+"fixed";
+
+
+confetti.style.width =
+
+Math.random()*8+4+"px";
+
+
+confetti.style.height =
+
+Math.random()*12+4+"px";
+
+
+confetti.style.background =
+
+colors[
+
+Math.floor(
+
+Math.random()*colors.length
+
+)
+
+];
+
+
+confetti.style.left =
+
+"50%";
+
+
+confetti.style.top =
+
+"45%";
+
+
+confetti.style.borderRadius =
+
+"2px";
+
+
+confetti.style.pointerEvents =
+
+"none";
+
+
+confetti.style.zIndex =
+
+"9999";
+
+
+const angle =
+
+Math.random()*360;
+
+
+const distance =
+
+Math.random()*600+150;
+
+
+const x =
+
+Math.cos(angle)*distance;
+
+
+const y =
+
+Math.sin(angle)*distance;
+
+
+confetti.animate([
+
+
+{
+
+transform:
+
+"translate(0,0) rotate(0deg)",
+
+opacity:1
+
+},
+
+
+{
+
+transform:
+
+`translate(${x}px,${y}px)
+
+rotate(${Math.random()*720}deg)`,
+
+
+opacity:0
+
+}
+
+
+],{
+
+
+duration:
+
+Math.random()*1000+1200,
+
+
+easing:"ease-out",
+
+
+fill:"forwards"
+
+
+});
+
+
+setTimeout(()=>{
+
+
+confetti.remove();
+
+
+},2200);
+
+
+}
+
+
+}
+
+
+function onYouTubeIframeAPIReady(){
+
+    player = new YT.Player('player',{
+
+        width:'100%',
+        height:'315',
+
+        videoId:'tgVYh94QH8k',
+
+        playerVars:{
+            rel:0,
+            modestbranding:1
+        },
+
+        events:{
+            onStateChange:onPlayerStateChange
+        }
+        
+    });
+    
+}
+
+function onPlayerStateChange(event){
+
+    switch(event.data){
+
+        case YT.PlayerState.PLAYING:
+
+            typingPaused = false;
+
+            if(!typingStarted){
+                startTypingEffect();
+            }
+
+            break;
+
+        case YT.PlayerState.PAUSED:
+
+            typingPaused = true;
+            typingSound.pause();
+
+            break;
+
+        case YT.PlayerState.ENDED:
+
+    typingPaused = true;
+    typingSound.pause();
+
+    
+
+    break;
+    }
+
+}
+
+let settingsOpen = false;
+
+function toggleSettings(){
+
+playClick();
+
+    const settingsBtn =
+    document.getElementById("settingsToggle");
+
+    const themeBtn =
+    document.getElementById("themeToggle");
+
+    const langBtn =
+    document.getElementById("langToggle");
+
+    settingsOpen = !settingsOpen;
+
+    if(settingsOpen){
+
+        settingsBtn.style.transform =
+        "rotate(-180deg)";
+
+        themeBtn.classList.remove("faded-out");
+        langBtn.classList.remove("faded-out");
+
+        themeBtn.classList.remove("hidden-settings");
+        langBtn.classList.remove("hidden-settings");
+
+    }else{
+
+        settingsBtn.style.transform =
+        "rotate(0deg)";
+
+        themeBtn.classList.add("hidden-settings");
+        langBtn.classList.add("hidden-settings");
+
+        setTimeout(() => {
+
+            themeBtn.classList.add("faded-out");
+            langBtn.classList.add("faded-out");
+
+        }, 200);
+
+    }
+
+}
+
+function goToFlowers(){
+
+    if(!flowersUnlocked){
+
+        const t =
+currentLanguage === "en"
+? lang.fil
+: lang.en;
+
+showNotification(
+    t.flowerLocked,
+    t.flowerLockedSub,
+    t.giftLocked
+);
+
+        return;
+    }
+
+    openFlowerPage();
+}
+
+function finishReading(){
+
+    flowersUnlocked = true;
+
+    document.getElementById("flowerBtn").textContent =
+    "🌸 Flowers";
+
+    document.getElementById("flowerImage")
+    .classList.remove("opacity-50");
+
+    if(currentLanguage === "en"){
+
+    showNotification(
+        "🌸 Na-unlock na ang mga Bulaklak!",
+        "Buksan ang susunod na regalo para magpatuloy! 🎁",
+        "🎁 Naka-unlock ang Regalo"
+    );
+
+}else{
+
+    showNotification(
+        "🌸 Flowers are now unlocked!",
+        "Open your next gift to continue! 🎁",
+        "🎁 Gift Unlocked"
+    );
+
+}
+
+    document.getElementById("doneReadingBtn")
+    .style.display = "none";
+
+}
+
+function unlockMusic(){
+
+    musicUnlocked = true;
+
+    const btn =
+    document.getElementById("musicBtn");
+
+    btn.textContent =
+    "🎵 Music Box";
+
+    btn.classList.remove("lock-error");
+
+    document
+    .getElementById("musicImage")
+    .classList.remove("opacity-50");
+
+    if(currentLanguage === "en"){
+
+    showNotification(
+        "🎵 Na-unlock na ang Music Box!",
+        "I-enjoy ang kanta! 🎶",
+        "🎁 Naka-unlock ang Regalo"
+    );
+
+}else{
+
+    showNotification(
+        "🎵 Music Box is now unlocked!",
+        "Enjoy the song! 🎶",
+        "🎁 Gift Unlocked"
+    );
+
+}
+
+}
+
+function toggleLanguage(){
+
+playClick();
+
+    const btn =
+    document.getElementById("langToggle");
+
+    if(currentLanguage === "en"){
+
+        currentLanguage = "fil";
+        btn.textContent = "🇺🇸";
+
+        updateLanguage();
+
+        showNotification(
+    "🇺🇸 English mode enabled!",
+    "Interface language changed.",
+    "🌐 Language"
+);
+
+    }else{
+
+        currentLanguage = "en";
+        btn.textContent = "🇵🇭";
+
+        updateLanguage();
+
+        showNotification(
+    "🇵🇭 Na enable na ang Filipino mode!",
+    "Napalitan ang wika ng interface.",
+    "🌐 Wika"
+);
+
+    }
+
+}
+
+function updateLanguage(){
+
+const loadingTitle =
+document.getElementById("loadingTitle");
+
+const openGiftBtn =
+document.getElementById("openGiftBtn");
+
+const exitBtn =
+document.getElementById("exitBtn");
+
+const birthdayTitle =
+document.getElementById("birthdayTitle");
+
+const birthdaySubtitle =
+document.getElementById("birthdaySubtitle");
+
+const backBtns =
+document.querySelectorAll(".backBtn");
+
+    const skipBtn =
+    document.getElementById("skipMessageBtn");
+
+    const doneBtn =
+    document.getElementById("doneReadingBtn");
+
+const giftPageTitle =
+document.getElementById("giftPageTitle");
+
+const giftPageSubtitle =
+document.getElementById("giftPageSubtitle");
+
+const gift1Label =
+document.getElementById("gift1Label");
+
+const gift2Label =
+document.getElementById("gift2Label");
+
+const gift3Label =
+document.getElementById("gift3Label");
+
+const messageTitle =
+document.getElementById("messageTitle");
+
+const messageSubtitle =
+document.getElementById("messageSubtitle");
+
+const flowerTitle =
+document.getElementById("flowerTitle");
+
+const flowerSubtitle =
+document.getElementById("flowerSubtitle");
+
+const musicTitle =
+document.getElementById("musicTitle");
+
+const musicSubtitle =
+document.getElementById("musicSubtitle");
+
+    if(currentLanguage === "fil"){
+    
+    if(loadingTitle)
+    loadingTitle.textContent =
+    "OPENING YOUR GIFT... HEHE";
+    
+    if(openGiftBtn)
+    openGiftBtn.textContent =
+    "🎁 Open";
+
+if(exitBtn)
+    exitBtn.textContent =
+    "🚪 Exit";
+
+        if(skipBtn)
+            skipBtn.textContent = "⏭ Skip Message";
+
+        if(doneBtn)
+            doneBtn.textContent = "Done Reading";
+            
+            if(birthdayTitle)
+    birthdayTitle.textContent =
+    "HAPPY BIRTHDAY!";
+    
+    if(giftPageTitle)
+    giftPageTitle.textContent =
+    "HAPPY BIRTHDAY KURTLYN! 🎉";
+
+if(giftPageSubtitle)
+    giftPageSubtitle.textContent =
+    "These are for you 💝";
+    
+    if(gift1Label)
+    gift1Label.textContent =
+    "Gift #1";
+    
+    if(gift2Label)
+    gift2Label.textContent = 
+    "Gift #2";
+
+    if(gift3Label)
+gift3Label.textContent = "Gift #3";
+
+if(messageTitle)
+    messageTitle.textContent =
+    "💌 A Message For You";
+    
+    if(flowerTitle)
+flowerTitle.textContent =
+"🌸 YOUR FAVORITE FLOWERSSS! 🌸";
+
+if(flowerSubtitle)
+flowerSubtitle.textContent =
+"These flowers are as beautiful as you 💕";
+
+if(messageSubtitle)
+    messageSubtitle.textContent =
+    "▶️ Play the video to proceed^^ and you can read my message below!";
+    
+    if(musicTitle)
+musicTitle.textContent =
+"🎵 THIS SONG REMINDS ME OF YOU 🎵";
+
+   if(musicSubtitle)
+musicSubtitle.textContent =
+"🎶 Every time I hear this song, it reminds me of you. 💖";
+
+if(birthdaySubtitle)
+    birthdaySubtitle.innerHTML =
+    `Enjoy your special day ✨
+    <br>
+    07/21/26
+    <br>
+    To: Kurtlyn
+    <br>
+    From: Jj`;
+            
+            backBtns.forEach(btn=>{
+    btn.textContent = "⬅ Back";
+});
+            
+            const flowerBtn =
+document.getElementById("flowerBtn");
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+const messageBtn =
+document.getElementById("messageBtn");
+
+if(flowerBtn)
+    flowerBtn.textContent =
+    flowersUnlocked ?
+    "🌸 Flowers" :
+"🔒 Flowers";
+    
+    if(musicBtn)
+    musicBtn.textContent =
+    musicUnlocked ?
+    "🎵 Music Box" :
+"🔒 Music Box";
+    
+    if(messageBtn)
+    messageBtn.textContent =
+    "💌 Message";
+
+    }else{
+    
+    if(loadingTitle)
+    loadingTitle.textContent =
+    "BINUBUKSAN ANG IYONG REGALO... HEHE";
+    
+    if(openGiftBtn)
+    openGiftBtn.textContent =
+    "🎁 Buksan";
+
+if(exitBtn)
+    exitBtn.textContent =
+    "🚪 Umalis";
+    
+    if(birthdayTitle)
+    birthdayTitle.textContent =
+    "MALIGAYANG KAARAWAN!";
+    
+    if(flowerTitle)
+flowerTitle.textContent =
+"🌸 MGA PABORITO MONG BULAKLAK! 🌸";
+
+if(flowerSubtitle)
+flowerSubtitle.textContent =
+"Kasing ganda ng mga bulaklak na ito ang iyong ngiti 💕";
+
+if(musicTitle)
+    musicTitle.textContent =
+    "🎵 PINAPAALALA KA NG KANTANG ITO 🎵";
+
+if(musicSubtitle)
+    musicSubtitle.textContent =
+    "🎶 Sa tuwing naririnig ko ang kantang ito, ikaw ang naaalala ko. 💖";
+
+if(birthdaySubtitle)
+    birthdaySubtitle.innerHTML =
+    `Sana ma-enjoy mo ang espesyal mong araw ✨
+    <br>
+    07/21/26
+    <br>
+    Para kay: Kurtlyn
+    <br>
+    Mula kay: Jj`;
+
+        if(skipBtn)
+            skipBtn.textContent = "⏭ Laktawan";
+
+        if(doneBtn)
+            doneBtn.textContent = "Tapos Na Magbasa";
+            
+            if(giftPageTitle)
+    giftPageTitle.textContent =
+    "MALIGAYANG KAARAWAN KURTLYN! 🎉";
+
+if(giftPageSubtitle)
+    giftPageSubtitle.textContent =
+    "Para sa'yo ang mga ito 💝";
+    
+    if(gift1Label)
+    gift1Label.textContent =
+    "Regalo #1";
+
+if(gift2Label)
+    gift2Label.textContent =
+    "Regalo #2";
+
+if(gift3Label)
+    gift3Label.textContent =
+    "Regalo #3";
+    
+    if(messageTitle)
+    messageTitle.textContent =
+    "💌 Isang Mensahe Para Sa'yo";
+
+if(messageSubtitle)
+    messageSubtitle.textContent =
+    "▶️ Panoorin ang video upang magpatuloy^^ at mababasa mo ang aking mensahe sa ibaba!";
+            
+            const flowerBtn =
+document.getElementById("flowerBtn");
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+const messageBtn =
+document.getElementById("messageBtn");
+
+if(flowerBtn)
+    flowerBtn.textContent =
+    flowersUnlocked ?
+    "🌸 Bulaklak" :
+"🔒 Bulaklak";
+    
+    if(musicBtn)
+    musicBtn.textContent =
+    musicUnlocked ?
+    "🎵 Musika" :
+"🔒 Musika";
+    
+    if(messageBtn)
+    messageBtn.textContent =
+    "💌 Mensahe";
+    
+    backBtns.forEach(btn=>{
+    btn.textContent = "⬅ Bumalik";
+});
+
+    }
+
+}
+
+document.getElementById("navToggleBtn")
+.addEventListener("click",()=>{
+
+    document.querySelector(".bottom-nav")
+    .classList.toggle("show-nav");
+
+});
+
+</script>
+
+<button
+id="settingsToggle"
+class="dark-toggle"
+onclick="toggleSettings()"
+style="
+position:fixed;
+top:10px;
+right:10px;
+z-index:9999;">
+⚙️
+</button>
+
+<button id="navToggleBtn" class="dark-toggle">
+    ☰
+</button>
+
+<button
+id="themeToggle"
+class="dark-toggle hidden-settings faded-out"
+onclick="toggleTheme()"
+style="
+position:fixed;
+top:10px;
+right:80px;
+z-index:9999;">
+<span id="themeIcon">☀️</span>
+</button>
+
+
+<button
+id="langToggle"
+class="dark-toggle hidden-settings faded-out"
+onclick="toggleLanguage()"
+style="
+position:fixed;
+top:10px;
+right:142px;
+z-index:9999;">
+🇺🇸
+</button>
+
+<div id="giftNotification" class="gift-notification">
+
+    <div
+id="giftNotificationTitle"
+class="gift-notification-title">
+    🎁 Gift Unlocked
+</div>
+
+    <div id="giftNotificationText" class="gift-notification-text">
+    You can now proceed with the next gift!
+</div>
+
+<div
+id="giftNotificationSubtext"
+style="
+font-size:13px;
+margin-top:6px;
+opacity:.85;
+">
+</div>
+
+</div>
+
+</body>
+
+</html>
